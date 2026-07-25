@@ -404,6 +404,7 @@ func (e *extension) acmeClient(cs certStore) (*xacme.Client, error) {
 	// shouldStartDomainRenewalARI).
 	return &xacme.Client{
 		Key:          key,
+		HTTPClient:   e.httpClient,
 		UserAgent:    "tailscaled/" + version.Long(),
 		DirectoryURL: envknob.String("TS_DEBUG_ACME_DIRECTORY_URL"),
 	}, nil
