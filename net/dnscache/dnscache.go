@@ -138,6 +138,9 @@ type Resolver struct {
 	// returns the original error.
 	LookupIPFallback func(ctx context.Context, host string) ([]netip.Addr, error)
 
+	// LookupHook, if non-nil, replaces Forward and LookupIPFallback.
+	LookupHook LookupHookFunc
+
 	// TTL is how long to keep entries cached
 	//
 	// If zero, a default (currently 10 minutes) is used.
@@ -375,6 +378,8 @@ func (r *Resolver) lookupIP(ctx context.Context, host string) (ip, ip6 netip.Add
 	src := srcForward
 	if r.LookupIPForTest != nil && testenv.InTest() {
 		ips, err = r.LookupIPForTest(ctx, host)
+	} else if r.LookupHook != nil {
+		ips, err = r.LookupHook(lookupCtx, host)
 	} else {
 		ips, err = r.fwd().LookupNetIP(lookupCtx, "ip", host)
 		if err != nil || len(ips) == 0 {
@@ -385,7 +390,7 @@ func (r *Resolver) lookupIP(ctx context.Context, host string) (ip, ip6 netip.Add
 			}
 		}
 	}
-	if buildfeatures.HasDNSResolveCache && (err != nil || len(ips) == 0) {
+	if buildfeatures.HasDNSResolveCache && (err != nil || len(ips) == 0) && r.LookupHook == nil {
 		if f, ok := HookLookupDiskCache.GetOk(); ok {
 			if cached, ok := f(host); ok {
 				r.dlogf("resolving %q from disk cache after error", host)
@@ -396,7 +401,7 @@ func (r *Resolver) lookupIP(ctx context.Context, host string) (ip, ip6 netip.Add
 			}
 		}
 	}
-	if (err != nil || len(ips) == 0) && r.LookupIPFallback != nil {
+	if (err != nil || len(ips) == 0) && r.LookupIPFallback != nil && r.LookupHook == nil {
 		lookupCtx, lookupCancel := context.WithTimeout(ctx, 30*time.Second)
 		defer lookupCancel()
 		fbIPs, fbErr := r.LookupIPFallback(lookupCtx, host)
