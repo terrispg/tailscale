@@ -55,6 +55,9 @@ func resolveAuthKey(ctx context.Context, args tailscale.ResolveAuthKeyArgs) (str
 		ClientSecret: strippedSecret,
 		TokenURL:     baseURL + "/api/v2/oauth/token",
 	}
+	if args.HTTPClient != nil {
+		ctx = context.WithValue(ctx, oauth2.HTTPClient, args.HTTPClient)
+	}
 
 	tokenSource := retryTokenSource{
 		ctx:      ctx,
