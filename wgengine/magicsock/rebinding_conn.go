@@ -17,6 +17,7 @@ import (
 	"github.com/metacubex/tailscale/net/sockopts"
 	"github.com/metacubex/tailscale/syncs"
 	"github.com/metacubex/tailscale/types/nettype"
+	"golang.org/x/net/ipv6"
 )
 
 // socketGroup contains sockets sharing one port.
@@ -198,7 +199,7 @@ func (c *RebindingUDPConn) LocalAddr() *net.UDPAddr {
 }
 
 func (c *RebindingUDPConn) localAddrLocked() *net.UDPAddr {
-	return c.group.conns[0].LocalAddr().(*net.UDPAddr)
+	return net.UDPAddrFromAddrPort(netaddr.FromStdNetAddr(c.group.conns[0].LocalAddr()))
 }
 
 func (c *RebindingUDPConn) Close() error {
