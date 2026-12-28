@@ -5,12 +5,12 @@ package favorites
 
 import (
 	"encoding/json"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/feature/favorites/pintype"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/feature/favorites/pintype"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // servePins handles GET and POST /localapi/v0/pins for the current profile: GET returns the pinned

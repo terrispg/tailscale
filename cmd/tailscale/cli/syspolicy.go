@@ -14,8 +14,8 @@ import (
 	"slices"
 	"text/tabwriter"
 
+	"github.com/metacubex/tailscale/util/syspolicy/setting"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/util/syspolicy/setting"
 )
 
 var syspolicyArgs struct {

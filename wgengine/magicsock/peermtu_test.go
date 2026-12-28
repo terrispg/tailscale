@@ -9,8 +9,8 @@ import (
 	"syscall"
 	"testing"
 
-	"tailscale.com/envknob"
-	"tailscale.com/net/sockopts"
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/net/sockopts"
 )
 
 func TestUDPSocketsDontFragment(t *testing.T) {

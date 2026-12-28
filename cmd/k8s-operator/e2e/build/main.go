@@ -20,7 +20,7 @@ import (
 	"path/filepath"
 	"syscall"
 
-	"tailscale.com/cmd/k8s-operator/e2e/internal/build"
+	"github.com/metacubex/tailscale/cmd/k8s-operator/e2e/internal/build"
 )
 
 var (

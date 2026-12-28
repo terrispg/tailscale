@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"testing"
 
-	"tailscale.com/tstest"
-	"tailscale.com/types/nettype"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/nettype"
 )
 
 var errListen = errors.New("test listen failure")

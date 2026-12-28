@@ -8,14 +8,14 @@ import (
 	"bufio"
 	"bytes"
 	"context"
-	"net/http"
+	"github.com/metacubex/http"
 	"time"
 
-	"tailscale.com/control/controlclient"
-	"tailscale.com/feature"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tempfork/httprec"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/control/controlclient"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tempfork/httprec"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 func init() {

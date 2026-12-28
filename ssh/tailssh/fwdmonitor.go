@@ -45,7 +45,7 @@ import (
 
 	"golang.org/x/sys/unix"
 
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/logger"
 
 	gliderssh "github.com/tailscale/gliderssh"
 	gossh "golang.org/x/crypto/ssh"

@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/tstime/mono"
-	"tailscale.com/types/key"
-	"tailscale.com/wgengine/wgint"
+	"github.com/metacubex/tailscale/tstime/mono"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/wgengine/wgint"
 )
 
 func TestExitNodeReportLockBoundary(t *testing.T) {

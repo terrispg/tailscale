@@ -5,15 +5,15 @@ package varz
 
 import (
 	"expvar"
-	"net/http/httptest"
+	"github.com/metacubex/http/httptest"
 	"reflect"
 	"strings"
 	"testing"
 
-	"tailscale.com/metrics"
-	"tailscale.com/syncs"
-	"tailscale.com/tstest"
-	"tailscale.com/version"
+	"github.com/metacubex/tailscale/metrics"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/version"
 )
 
 func TestVarzHandler(t *testing.T) {

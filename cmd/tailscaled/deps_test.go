@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/feature/featuretags"
-	"tailscale.com/tstest/deptest"
+	"github.com/metacubex/tailscale/feature/featuretags"
+	"github.com/metacubex/tailscale/tstest/deptest"
 )
 
 func TestOmitServiceClientPrefs(t *testing.T) {

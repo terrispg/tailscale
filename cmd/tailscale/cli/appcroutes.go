@@ -11,8 +11,8 @@ import (
 	"slices"
 	"strings"
 
+	"github.com/metacubex/tailscale/types/appctype"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/types/appctype"
 )
 
 var appcRoutesArgs struct {

@@ -15,8 +15,8 @@ import (
 	"os"
 	"strings"
 
-	"golang.org/x/oauth2/clientcredentials"
-	"tailscale.com/internal/client/tailscale"
+	"github.com/metacubex/tailscale/internal/client/tailscale"
+	"github.com/metacubex/tailscale/tempfork/oauth2/clientcredentials"
 )
 
 func main() {

@@ -10,11 +10,11 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"net/url"
 
-	"tailscale.com/types/opt"
+	"github.com/metacubex/tailscale/types/opt"
 )
 
 type GetDevicesResponse struct {

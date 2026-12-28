@@ -5,7 +5,7 @@
 
 package tslockjsonv1
 
-import "tailscale.com/cmd/tailscale/jsonoutput"
+import "github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
 
 // StatusResponse is the full Tailnet Lock Status output collected from the local Tailscale daemon.
 type StatusResponse struct {

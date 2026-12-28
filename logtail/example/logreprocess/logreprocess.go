@@ -8,14 +8,14 @@ import (
 	"bufio"
 	"encoding/json"
 	"flag"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"os"
 	"strings"
 	"time"
 
-	"tailscale.com/types/logid"
+	"github.com/metacubex/tailscale/types/logid"
 )
 
 func main() {

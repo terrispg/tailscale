@@ -13,8 +13,8 @@ import (
 
 	qt "github.com/frankban/quicktest"
 	"github.com/google/go-cmp/cmp/cmpopts"
+	"github.com/metacubex/tailscale/util/must"
 	"golang.org/x/sync/errgroup"
-	"tailscale.com/util/must"
 )
 
 // Reduce the range of pool levels for testing purposes.

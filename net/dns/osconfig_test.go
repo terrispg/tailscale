@@ -9,9 +9,9 @@ import (
 	"reflect"
 	"testing"
 
-	"tailscale.com/tstest"
-	"tailscale.com/types/dnstype"
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/dnstype"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 func TestOSConfigPrintable(t *testing.T) {

@@ -12,7 +12,7 @@ import (
 	"os/user"
 	"testing"
 
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func TestUserLookupGetentFallbackErrors(t *testing.T) {

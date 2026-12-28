@@ -13,11 +13,11 @@ import (
 	"sync"
 	"time"
 
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/logger"
 	gliderssh "github.com/tailscale/gliderssh"
-	"tailscale.com/envknob"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/logger"
 )
 
 // Register installs tailssh's hooks and child process handlers. It is

@@ -19,8 +19,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/net/dns/dnsmessage"
-	"tailscale.com/tstest"
 )
 
 // startFakeLegacyDaemon starts a fake Android 9 era dnsproxyd that

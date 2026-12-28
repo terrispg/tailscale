@@ -10,10 +10,10 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"net/netip"
 	"net/url"
 	"os"
@@ -21,8 +21,8 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/ipn"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func TestExpandProxyArgUnix(t *testing.T) {

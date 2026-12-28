@@ -5,19 +5,19 @@ package prober
 
 import (
 	"context"
-	"crypto/tls"
 	"crypto/x509"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
-	"net/http"
 	"net/netip"
 	"slices"
 	"sync"
 	"time"
 
-	"tailscale.com/util/mak"
-	"tailscale.com/util/singleflight"
+	"github.com/metacubex/tailscale/util/mak"
+	"github.com/metacubex/tailscale/util/singleflight"
 )
 
 const expiresSoon = 7 * 24 * time.Hour // 7 days from now

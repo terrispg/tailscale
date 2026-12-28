@@ -5,18 +5,18 @@
 package helloserver
 
 import (
-	"crypto/tls"
 	"embed"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"html/template"
 	"log"
-	"net/http"
 	"strings"
 	"time"
 
-	"tailscale.com/client/local"
-	"tailscale.com/client/tailscale/apitype"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/client/local"
+	"github.com/metacubex/tailscale/client/tailscale/apitype"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
 )
 
 //go:embed hello.tmpl.html

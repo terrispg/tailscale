@@ -8,7 +8,7 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/types/views"
+	"github.com/metacubex/tailscale/types/views"
 )
 
 func TestSet(t *testing.T) {

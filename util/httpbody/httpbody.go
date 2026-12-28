@@ -16,10 +16,10 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 
-	"tailscale.com/util/ctxkey"
+	"github.com/metacubex/tailscale/util/ctxkey"
 )
 
 // ErrTooLarge is reported by a body wrapped with [LimitSize] once more

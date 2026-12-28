@@ -11,8 +11,8 @@ import (
 	"path/filepath"
 	"strings"
 
+	"github.com/metacubex/tailscale/drive"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/drive"
 )
 
 const (

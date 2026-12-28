@@ -10,10 +10,10 @@ import (
 	"encoding/base64"
 	"fmt"
 
-	"tailscale.com/cmd/tailscale/jsonoutput"
-	"tailscale.com/cmd/tailscale/tslockjsonv1"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/tka"
+	"github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
+	"github.com/metacubex/tailscale/cmd/tailscale/tslockjsonv1"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/tka"
 )
 
 // LogResponse returns the stored TKA state as a JSON object to the CLI,

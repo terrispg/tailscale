@@ -7,10 +7,10 @@ package dnscache
 
 import (
 	"context"
-	"crypto/tls"
 	"crypto/x509"
 	"errors"
 	"fmt"
+	"github.com/metacubex/tls"
 	"log"
 	"net"
 	"net/netip"
@@ -20,17 +20,17 @@ import (
 	"sync/atomic"
 	"time"
 
-	"tailscale.com/envknob"
-	"tailscale.com/feature"
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/net/bakedroots"
-	"tailscale.com/net/netx"
-	"tailscale.com/syncs"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/clientmetric"
-	"tailscale.com/util/cloudenv"
-	"tailscale.com/util/singleflight"
-	"tailscale.com/util/testenv"
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/net/bakedroots"
+	"github.com/metacubex/tailscale/net/netx"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/clientmetric"
+	"github.com/metacubex/tailscale/util/cloudenv"
+	"github.com/metacubex/tailscale/util/singleflight"
+	"github.com/metacubex/tailscale/util/testenv"
 )
 
 // HookSetCacheDir optionally points to the dnsresolvecache feature's

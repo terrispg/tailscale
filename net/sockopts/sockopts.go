@@ -11,7 +11,7 @@ import (
 	"runtime"
 	"syscall"
 
-	"tailscale.com/types/nettype"
+	"github.com/metacubex/tailscale/types/nettype"
 )
 
 // RawConn returns the socket underlying pconn.

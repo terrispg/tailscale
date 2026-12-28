@@ -6,9 +6,9 @@ package main
 
 import (
 	"flag"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"net/url"
 	"os"
 	"strings"

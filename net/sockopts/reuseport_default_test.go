@@ -8,7 +8,7 @@ package sockopts
 import (
 	"testing"
 
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func TestBindUDPGroupUnsupported(t *testing.T) {

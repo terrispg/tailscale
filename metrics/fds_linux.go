@@ -8,8 +8,8 @@ import (
 	"sync"
 	"syscall"
 
+	"github.com/metacubex/tailscale/util/dirwalk"
 	"go4.org/mem"
-	"tailscale.com/util/dirwalk"
 )
 
 // counter is a reusable counter for counting file descriptors.

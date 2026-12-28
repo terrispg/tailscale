@@ -14,9 +14,9 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/reconcile"
 
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/k8s-operator/reconciler/proxygrouppolicy"
-	"tailscale.com/k8s-operator/reconciler/reconcilertest"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/proxygrouppolicy"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/reconcilertest"
 )
 
 func TestReconciler_Reconcile(t *testing.T) {

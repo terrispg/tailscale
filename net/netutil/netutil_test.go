@@ -4,9 +4,9 @@
 package netutil
 
 import (
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"os"
 	"os/exec"
 	"runtime"

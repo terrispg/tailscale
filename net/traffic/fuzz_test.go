@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func FuzzNodeHasherCompare(f *testing.F) {

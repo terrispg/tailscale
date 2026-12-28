@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func TestGenerateTree(t *testing.T) {

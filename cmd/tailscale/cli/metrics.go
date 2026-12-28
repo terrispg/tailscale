@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/metacubex/tailscale/atomicfile"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/atomicfile"
 )
 
 var metricsCmd = &ffcli.Command{

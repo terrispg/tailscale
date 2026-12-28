@@ -8,13 +8,13 @@ package authretry
 import (
 	"context"
 	"errors"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"time"
 
-	"golang.org/x/oauth2"
-	tsclient "tailscale.com/client/tailscale"
-	"tailscale.com/util/backoff"
+	tsclient "github.com/metacubex/tailscale/client/tailscale"
+	"github.com/metacubex/tailscale/tempfork/oauth2"
+	"github.com/metacubex/tailscale/util/backoff"
 )
 
 // RetryOnTransientFailure calls fn up to attempts times, retrying transient

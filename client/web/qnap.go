@@ -7,13 +7,13 @@
 package web
 
 import (
-	"crypto/tls"
 	"encoding/xml"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
 	"log"
-	"net/http"
 	"net/url"
 )
 

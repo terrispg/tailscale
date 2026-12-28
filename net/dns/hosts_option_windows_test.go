@@ -6,8 +6,8 @@ package dns
 import (
 	"testing"
 
-	"tailscale.com/control/controlknobs"
-	"tailscale.com/envknob"
+	"github.com/metacubex/tailscale/control/controlknobs"
+	"github.com/metacubex/tailscale/envknob"
 )
 
 func TestDisableHostsFileUpdatesLocal(t *testing.T) {

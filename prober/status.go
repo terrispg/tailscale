@@ -6,13 +6,13 @@ package prober
 import (
 	"embed"
 	"fmt"
+	"github.com/metacubex/http"
 	"html/template"
-	"net/http"
 	"strings"
 	"time"
 
-	"tailscale.com/tsweb"
-	"tailscale.com/util/mak"
+	"github.com/metacubex/tailscale/tsweb"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 //go:embed status.html

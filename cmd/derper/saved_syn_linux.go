@@ -16,8 +16,8 @@ import (
 	"syscall"
 	"time"
 
+	"github.com/metacubex/tailscale/derp/derpserver"
 	"golang.org/x/sys/unix"
-	"tailscale.com/derp/derpserver"
 )
 
 // maxSavedSynRate is the rate above which TCP_SAVE_SYN is disabled.

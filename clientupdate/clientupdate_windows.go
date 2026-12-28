@@ -19,9 +19,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
+	"github.com/metacubex/tailscale/util/winutil"
+	"github.com/metacubex/tailscale/util/winutil/authenticode"
 	"golang.org/x/sys/windows"
-	"tailscale.com/util/winutil"
-	"tailscale.com/util/winutil/authenticode"
 )
 
 const (

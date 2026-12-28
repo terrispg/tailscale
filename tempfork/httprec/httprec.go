@@ -10,8 +10,8 @@ package httprec
 import (
 	"bytes"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/textproto"
 	"strconv"
 )

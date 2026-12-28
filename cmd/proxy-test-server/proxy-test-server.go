@@ -6,18 +6,18 @@
 package main
 
 import (
-	"crypto/tls"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"log"
 	"net"
-	"net/http"
 	"os"
 	"strings"
 
+	"github.com/metacubex/tailscale/net/connectproxy"
+	"github.com/metacubex/tailscale/tempfork/acme"
 	"golang.org/x/crypto/acme/autocert"
-	"tailscale.com/net/connectproxy"
-	"tailscale.com/tempfork/acme"
 )
 
 var (

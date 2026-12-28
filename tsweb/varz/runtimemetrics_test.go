@@ -6,9 +6,9 @@ package varz
 import (
 	"bytes"
 	"expvar"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"math"
-	"net/http/httptest"
 	"runtime"
 	"runtime/metrics"
 	"slices"
@@ -16,11 +16,11 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/metacubex/tailscale/util/racebuild"
+	"github.com/metacubex/tailscale/version"
 	dto "github.com/prometheus/client_model/go"
 	"github.com/prometheus/common/expfmt"
 	"github.com/prometheus/common/model"
-	"tailscale.com/util/racebuild"
-	"tailscale.com/version"
 )
 
 // runtimeMetricDescs returns the runtime's metric descriptions by name.

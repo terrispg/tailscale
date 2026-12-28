@@ -36,7 +36,7 @@ import (
 	"strings"
 	"time"
 
-	"tailscale.com/cmd/testwrapper/flakytest"
+	"github.com/metacubex/tailscale/cmd/testwrapper/flakytest"
 )
 
 // Per-test retry policy. See package doc comment.

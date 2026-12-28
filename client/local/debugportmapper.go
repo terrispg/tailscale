@@ -9,14 +9,14 @@ import (
 	"cmp"
 	"context"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/netip"
 	"net/url"
 	"strconv"
 	"time"
 
-	"tailscale.com/client/tailscale/apitype"
+	"github.com/metacubex/tailscale/client/tailscale/apitype"
 )
 
 // DebugPortmapOpts contains options for the [Client.DebugPortmap] command.

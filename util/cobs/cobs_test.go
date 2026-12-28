@@ -12,7 +12,7 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 var x = func(s string) []byte { return must.Get(hex.DecodeString(s)) }

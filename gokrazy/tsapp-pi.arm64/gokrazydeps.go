@@ -14,7 +14,7 @@ import (
 	_ "github.com/gokrazy/kernel.rpi"
 	_ "github.com/gokrazy/rpi-eeprom"
 	_ "github.com/gokrazy/serial-busybox"
+	_ "github.com/metacubex/tailscale/cmd/tailscale"
+	_ "github.com/metacubex/tailscale/cmd/tailscaled"
 	_ "github.com/tailscale/ts-gokrazy/gokrazyinit"
-	_ "tailscale.com/cmd/tailscale"
-	_ "tailscale.com/cmd/tailscaled"
 )

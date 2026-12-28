@@ -6,17 +6,17 @@ package taildrop
 import (
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/url"
 	"strings"
 	"time"
 
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/tailcfg/peercap"
-	"tailscale.com/tstime"
-	"tailscale.com/util/clientmetric"
-	"tailscale.com/util/httphdr"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
+	"github.com/metacubex/tailscale/tstime"
+	"github.com/metacubex/tailscale/util/clientmetric"
+	"github.com/metacubex/tailscale/util/httphdr"
 )
 
 var (

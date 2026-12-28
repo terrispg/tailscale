@@ -8,14 +8,14 @@ import (
 	"net/netip"
 	"strings"
 
+	"github.com/metacubex/tailscale/net/ipset"
+	"github.com/metacubex/tailscale/net/netaddr"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
+	"github.com/metacubex/tailscale/types/ipproto"
+	"github.com/metacubex/tailscale/types/views"
 	"go4.org/netipx"
-	"tailscale.com/net/ipset"
-	"tailscale.com/net/netaddr"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/tailcfg/peercap"
-	"tailscale.com/types/ipproto"
-	"tailscale.com/types/views"
 )
 
 var defaultProtos = []ipproto.Proto{

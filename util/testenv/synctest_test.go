@@ -8,7 +8,7 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/util/testenv"
+	"github.com/metacubex/tailscale/util/testenv"
 )
 
 func TestInSynctestBubble(t *testing.T) {

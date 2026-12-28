@@ -8,13 +8,13 @@ package localapi
 import (
 	"encoding/json"
 	"errors"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"reflect"
 	"testing"
 
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func TestServeCertStatus(t *testing.T) {

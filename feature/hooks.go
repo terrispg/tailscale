@@ -4,14 +4,14 @@
 package feature
 
 import (
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/url"
 	"os"
 	"sync"
 
-	"tailscale.com/types/logger"
-	"tailscale.com/types/persist"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/types/persist"
 )
 
 // HookRegisterLogSinkFlags is a hook for the syslog feature to register

@@ -6,12 +6,12 @@ package derpserver
 import (
 	"bufio"
 	"expvar"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"strings"
 
 	"github.com/coder/websocket"
-	"tailscale.com/net/wsconn"
+	"github.com/metacubex/tailscale/net/wsconn"
 )
 
 var counterWebSocketAccepts = expvar.NewInt("derp_websocket_accepts")

@@ -13,19 +13,19 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"hash/fnv"
 	"log"
 	"maps"
 	"math/rand"
-	"net/http"
 	"slices"
 	"sync"
 	"time"
 
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/tsweb"
 	"github.com/prometheus/client_golang/prometheus"
 	"golang.org/x/sync/errgroup"
-	"tailscale.com/syncs"
-	"tailscale.com/tsweb"
 )
 
 // recentHistSize is the number of recent probe results and latencies to keep

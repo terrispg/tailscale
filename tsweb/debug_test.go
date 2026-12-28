@@ -5,9 +5,9 @@ package tsweb
 
 import (
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
-	"net/http"
-	"net/http/httptest"
 	"net/netip"
 	"runtime"
 	"slices"

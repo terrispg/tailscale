@@ -12,11 +12,11 @@ import (
 	"bufio"
 	"cmp"
 	"context"
-	"crypto/tls"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"net"
-	"net/http"
 	"net/netip"
 	"sync/atomic"
 )

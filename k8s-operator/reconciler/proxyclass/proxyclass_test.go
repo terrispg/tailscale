@@ -18,11 +18,11 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/reconcile"
 
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/k8s-operator/reconciler/proxyclass"
-	"tailscale.com/k8s-operator/reconciler/reconcilertest"
-	"tailscale.com/k8s-operator/reconciler/tailscaled"
-	"tailscale.com/tstest"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/proxyclass"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/reconcilertest"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/tailscaled"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func TestProxyClass(t *testing.T) {

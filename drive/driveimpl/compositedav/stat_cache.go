@@ -6,15 +6,15 @@ package compositedav
 import (
 	"bytes"
 	"encoding/xml"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"net/url"
 	"sync"
 	"time"
 
 	"github.com/jellydator/ttlcache/v3"
+	"github.com/metacubex/tailscale/drive/driveimpl/shared"
 	"golang.org/x/text/unicode/norm"
-	"tailscale.com/drive/driveimpl/shared"
 )
 
 var (

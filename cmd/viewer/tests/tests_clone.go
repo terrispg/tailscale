@@ -9,8 +9,8 @@ import (
 	"maps"
 	"net/netip"
 
+	"github.com/metacubex/tailscale/types/views"
 	"golang.org/x/exp/constraints"
-	"tailscale.com/types/views"
 )
 
 // Clone makes a deep copy of StructWithPtrs.

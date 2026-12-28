@@ -17,15 +17,15 @@ import (
 	"testing/synctest"
 	"time"
 
+	"github.com/metacubex/gvisor/pkg/buffer"
+	"github.com/metacubex/gvisor/pkg/tcpip/stack"
+	"github.com/metacubex/tailscale/net/packet"
+	"github.com/metacubex/tailscale/types/ipproto"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/util/usermetric"
+	"github.com/metacubex/tailscale/wgengine/filter"
 	"go4.org/netipx"
-	"gvisor.dev/gvisor/pkg/buffer"
-	"gvisor.dev/gvisor/pkg/tcpip/stack"
-	"tailscale.com/net/packet"
-	"tailscale.com/types/ipproto"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/eventbus/eventbustest"
-	"tailscale.com/util/usermetric"
-	"tailscale.com/wgengine/filter"
 )
 
 func newInjectionTestPacket(data []byte, released *atomic.Int32) *stack.PacketBuffer {

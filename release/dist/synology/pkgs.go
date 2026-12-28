@@ -18,7 +18,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"tailscale.com/release/dist"
+	"github.com/metacubex/tailscale/release/dist"
 )
 
 type target struct {

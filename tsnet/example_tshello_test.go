@@ -6,12 +6,12 @@ package tsnet_test
 import (
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"html"
 	"log"
-	"net/http"
 	"strings"
 
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 func firstLabel(s string) string {

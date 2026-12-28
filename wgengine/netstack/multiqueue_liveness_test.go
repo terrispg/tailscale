@@ -12,12 +12,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tailscale/wireguard-go/tun"
-	"gvisor.dev/gvisor/pkg/tcpip/header"
-	"gvisor.dev/gvisor/pkg/tcpip/stack"
-	"tailscale.com/net/tstun"
-	"tailscale.com/util/eventbus/eventbustest"
-	"tailscale.com/util/usermetric"
+	"github.com/metacubex/gvisor/pkg/tcpip/header"
+	"github.com/metacubex/gvisor/pkg/tcpip/stack"
+	"github.com/metacubex/tailscale-wireguard-go/tun"
+	"github.com/metacubex/tailscale/net/tstun"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/util/usermetric"
 )
 
 type queueTestTUN struct {

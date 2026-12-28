@@ -6,11 +6,11 @@ package appconnectors
 
 import (
 	"encoding/json"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/feature"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func init() {

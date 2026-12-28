@@ -17,15 +17,15 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/ipn/store/mem"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tsd"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/logid"
+	"github.com/metacubex/tailscale/wgengine"
 	gliderssh "github.com/tailscale/gliderssh"
 	"golang.org/x/crypto/ssh"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/ipn/store/mem"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tsd"
-	"tailscale.com/tstest"
-	"tailscale.com/types/logid"
-	"tailscale.com/wgengine"
 )
 
 // testSSHHarness is the in-process SSH server harness shared by TestSSH

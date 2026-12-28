@@ -11,9 +11,9 @@ import (
 	"net/netip"
 	"slices"
 
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/tailcfg"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/tailcfg"
 )
 
 var ipCmd = &ffcli.Command{

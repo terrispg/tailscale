@@ -7,14 +7,14 @@ package local
 
 import (
 	"context"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"testing"
 
-	"tailscale.com/tstest/deptest"
-	"tailscale.com/tstest/nettest"
-	"tailscale.com/types/key"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/tstest/deptest"
+	"github.com/metacubex/tailscale/tstest/nettest"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 func TestGetServeConfigFromJSON(t *testing.T) {

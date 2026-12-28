@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func FuzzRoundtrip(f *testing.F) {

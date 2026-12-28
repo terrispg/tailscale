@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/tstest/natlab/vnet"
+	"github.com/metacubex/tailscale/tstest/natlab/vnet"
 )
 
 // TestDhcpcdFiles checks the files [DHCPClientDhcpcd] provisions: the

@@ -12,9 +12,9 @@ import (
 	"net/netip"
 	"sync"
 
-	"tailscale.com/net/ipset"
-	"tailscale.com/net/tsaddr"
-	"tailscale.com/types/views"
+	"github.com/metacubex/tailscale/net/ipset"
+	"github.com/metacubex/tailscale/net/tsaddr"
+	"github.com/metacubex/tailscale/types/views"
 )
 
 // v4BroadcastAddr is 255.255.255.255, the limited broadcast address.

@@ -21,8 +21,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/crypto/ssh"
-	"tailscale.com/tstest"
 )
 
 // init fail-fasts any missing invariant (TAILSCALED_PATH, test user,

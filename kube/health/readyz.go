@@ -6,9 +6,9 @@
 package health
 
 import (
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // RegisterReadyzHandlers registers a readiness probe at /readyz, so each part

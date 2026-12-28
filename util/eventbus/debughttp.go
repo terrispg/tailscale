@@ -10,11 +10,11 @@ import (
 	"cmp"
 	"embed"
 	"fmt"
+	"github.com/metacubex/http"
 	"html/template"
 	"io"
 	"io/fs"
 	"log"
-	"net/http"
 	"path/filepath"
 	"reflect"
 	"slices"
@@ -22,7 +22,7 @@ import (
 	"sync"
 
 	"github.com/coder/websocket"
-	"tailscale.com/tsweb"
+	"github.com/metacubex/tailscale/tsweb"
 )
 
 type httpDebugger struct {

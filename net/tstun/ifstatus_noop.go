@@ -8,8 +8,8 @@ package tstun
 import (
 	"time"
 
-	"github.com/tailscale/wireguard-go/tun"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale-wireguard-go/tun"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // Dummy implementation that does nothing.

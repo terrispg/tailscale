@@ -11,15 +11,15 @@ import (
 	"slices"
 	"time"
 
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/net/traffic"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/tsconst"
+	"github.com/metacubex/tailscale/util/clientmetric"
+	"github.com/metacubex/tailscale/util/mak"
 	"golang.org/x/sync/errgroup"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/net/traffic"
-	"tailscale.com/syncs"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/tsconst"
-	"tailscale.com/util/clientmetric"
-	"tailscale.com/util/mak"
 )
 
 var (

@@ -14,8 +14,8 @@ import (
 
 	"github.com/peterbourgon/ff/v3/ffcli"
 
-	"tailscale.com/cmd/tailscale/tsdnsjsonv0"
-	"tailscale.com/types/dnstype"
+	"github.com/metacubex/tailscale/cmd/tailscale/tsdnsjsonv0"
+	"github.com/metacubex/tailscale/types/dnstype"
 )
 
 var dnsStatusCmd = &ffcli.Command{

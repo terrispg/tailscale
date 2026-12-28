@@ -8,11 +8,11 @@ package local
 import (
 	"context"
 	"errors"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"testing"
 
-	"tailscale.com/tstest/nettest"
+	"github.com/metacubex/tailscale/tstest/nettest"
 )
 
 func TestCertStatusUnsupported(t *testing.T) {

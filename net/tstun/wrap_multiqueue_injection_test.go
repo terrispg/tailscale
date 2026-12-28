@@ -14,9 +14,9 @@ import (
 	"testing"
 	"testing/synctest"
 
-	"github.com/tailscale/wireguard-go/tun"
-	"tailscale.com/util/eventbus/eventbustest"
-	"tailscale.com/util/usermetric"
+	"github.com/metacubex/tailscale-wireguard-go/tun"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/util/usermetric"
 )
 
 // injectionTestQueue is a native TUN queue used by injection tests.

@@ -26,7 +26,7 @@ import (
 	"syscall"
 	"time"
 
-	"tailscale.com/hostinfo"
+	"github.com/metacubex/tailscale/hostinfo"
 )
 
 // monitorSpawnPrefix is the argv prefix following the executable path,

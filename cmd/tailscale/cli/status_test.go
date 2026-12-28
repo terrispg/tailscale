@@ -6,7 +6,7 @@ package cli
 import (
 	"testing"
 
-	"tailscale.com/ipn/ipnstate"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
 )
 
 func TestProtocolLabel(t *testing.T) {

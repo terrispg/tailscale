@@ -7,12 +7,12 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"strings"
 	"testing"
 
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func mustReqWithContext(ctx context.Context) *http.Request {

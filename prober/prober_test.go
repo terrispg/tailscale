@@ -8,9 +8,9 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
-	"net/http"
-	"net/http/httptest"
 	"net/url"
 	"regexp"
 	"strings"
@@ -21,9 +21,9 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/tsweb"
 	"github.com/prometheus/client_golang/prometheus/testutil"
-	"tailscale.com/tstest"
-	"tailscale.com/tsweb"
 )
 
 const (

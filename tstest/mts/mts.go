@@ -14,11 +14,11 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"log"
 	"maps"
 	"net"
-	"net/http"
 	"net/url"
 	"os"
 	"os/exec"
@@ -30,10 +30,10 @@ import (
 	"syscall"
 	"time"
 
-	"tailscale.com/client/local"
-	"tailscale.com/types/bools"
-	"tailscale.com/types/lazy"
-	"tailscale.com/util/mak"
+	"github.com/metacubex/tailscale/client/local"
+	"github.com/metacubex/tailscale/types/bools"
+	"github.com/metacubex/tailscale/types/lazy"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 func usage(args ...any) {

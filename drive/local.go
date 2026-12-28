@@ -10,9 +10,9 @@
 package drive
 
 import (
+	"github.com/metacubex/http"
 	"iter"
 	"net"
-	"net/http"
 )
 
 // Remote represents a remote Taildrive node.

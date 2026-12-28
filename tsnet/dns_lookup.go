@@ -15,8 +15,8 @@ import (
 
 	dnsmessage "golang.org/x/net/dns/dnsmessage"
 
-	"tailscale.com/types/netmap"
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/types/netmap"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 // dnsResolver resolves addresses under the server's current tailnet DNS policy.

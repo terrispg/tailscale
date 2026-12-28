@@ -14,9 +14,9 @@ import (
 
 	dnsmessage "golang.org/x/net/dns/dnsmessage"
 
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/netmap"
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/netmap"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 func TestSearchCandidates(t *testing.T) {

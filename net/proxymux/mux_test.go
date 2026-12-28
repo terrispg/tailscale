@@ -5,13 +5,13 @@ package proxymux
 
 import (
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httputil"
 	"net"
-	"net/http"
-	"net/http/httputil"
 	"net/url"
 	"testing"
 
-	"tailscale.com/net/socks5"
+	"github.com/metacubex/tailscale/net/socks5"
 )
 
 func TestSplitSOCKSAndHTTP(t *testing.T) {

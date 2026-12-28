@@ -5,4 +5,4 @@
 
 package condregister
 
-import _ "tailscale.com/feature/dnsresolvecache"
+import _ "github.com/metacubex/tailscale/feature/dnsresolvecache"

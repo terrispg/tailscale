@@ -9,9 +9,9 @@ import (
 	"context"
 	"io"
 
-	"tailscale.com/client/local"
-	"tailscale.com/ipn"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/client/local"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 // LocalClient is roughly a subset of the local.Client struct's methods, used

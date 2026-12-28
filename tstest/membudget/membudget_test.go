@@ -18,23 +18,23 @@ package membudget
 
 import (
 	"context"
-	"net/http/httptest"
+	"github.com/metacubex/http/httptest"
 	"runtime"
 	"testing"
 	"time"
 
-	"tailscale.com/ipn/store/mem"
-	"tailscale.com/net/netns"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tsnet"
-	"tailscale.com/tstest/integration"
-	"tailscale.com/tstest/integration/testcontrol"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/ipn/store/mem"
+	"github.com/metacubex/tailscale/net/netns"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tsnet"
+	"github.com/metacubex/tailscale/tstest/integration"
+	"github.com/metacubex/tailscale/tstest/integration/testcontrol"
+	"github.com/metacubex/tailscale/types/logger"
 
 	// Match the feature set of shipping clients as closely as possible so
 	// that feature init cost is measured. (tsnet by default imports only a
 	// subset of features.)
-	_ "tailscale.com/feature/condregister"
+	_ "github.com/metacubex/tailscale/feature/condregister"
 )
 
 // Budgets, in bytes of live heap (measured after runtime.GC).

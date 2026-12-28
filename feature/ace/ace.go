@@ -7,10 +7,10 @@ package ace
 import (
 	"net/netip"
 
-	"tailscale.com/control/controlhttp"
-	"tailscale.com/feature"
-	"tailscale.com/net/ace"
-	"tailscale.com/net/netx"
+	"github.com/metacubex/tailscale/control/controlhttp"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/ace"
+	"github.com/metacubex/tailscale/net/netx"
 )
 
 func init() {

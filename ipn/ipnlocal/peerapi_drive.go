@@ -6,13 +6,13 @@
 package ipnlocal
 
 import (
-	"net/http"
+	"github.com/metacubex/http"
 	"path/filepath"
 	"strings"
 
-	"tailscale.com/drive"
-	"tailscale.com/tailcfg/peercap"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/drive"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 const (

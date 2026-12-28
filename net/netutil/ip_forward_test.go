@@ -7,7 +7,7 @@ import (
 	"net/netip"
 	"testing"
 
-	"tailscale.com/net/netmon"
+	"github.com/metacubex/tailscale/net/netmon"
 )
 
 func TestProtocolsRequiredForForwarding(t *testing.T) {

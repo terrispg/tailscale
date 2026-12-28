@@ -7,16 +7,16 @@ package derpserver
 
 import (
 	"context"
-	"crypto/tls"
 	"encoding/binary"
 	"errors"
 	"fmt"
+	"github.com/metacubex/tls"
 	"net"
 	"time"
 	"unsafe"
 
+	"github.com/metacubex/tailscale/net/tcpinfo"
 	"golang.org/x/sys/unix"
-	"tailscale.com/net/tcpinfo"
 )
 
 // recordSavedSyn records the MSS from the connection's saved SYN, if enabled

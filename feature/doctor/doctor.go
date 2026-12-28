@@ -8,18 +8,18 @@ package doctor
 import (
 	"context"
 	"fmt"
+	"github.com/metacubex/http"
 	"html"
-	"net/http"
 	"time"
 
-	"tailscale.com/doctor"
-	"tailscale.com/doctor/ethtool"
-	"tailscale.com/doctor/permissions"
-	"tailscale.com/doctor/routetable"
-	"tailscale.com/feature"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/net/tsaddr"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/doctor"
+	"github.com/metacubex/tailscale/doctor/ethtool"
+	"github.com/metacubex/tailscale/doctor/permissions"
+	"github.com/metacubex/tailscale/doctor/routetable"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/net/tsaddr"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 func init() {

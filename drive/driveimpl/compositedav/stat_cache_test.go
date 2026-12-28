@@ -5,8 +5,8 @@ package compositedav
 
 import (
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"net/url"
 	"path"
 	"strings"
@@ -14,7 +14,7 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 var parentPath = "/parent with spaces"

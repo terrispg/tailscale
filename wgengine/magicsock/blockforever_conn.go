@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"tailscale.com/syncs"
+	"github.com/metacubex/tailscale/syncs"
 )
 
 // blockForeverConn is a net.PacketConn whose reads block until it is closed.

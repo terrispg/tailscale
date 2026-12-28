@@ -7,7 +7,7 @@ import (
 	"flag"
 	"fmt"
 
-	"tailscale.com/cmd/tailscale/jsonoutput"
+	"github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
 )
 
 var args struct {

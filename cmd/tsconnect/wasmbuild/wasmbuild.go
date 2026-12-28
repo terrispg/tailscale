@@ -16,7 +16,7 @@ import (
 	"runtime"
 	"strings"
 
-	"tailscale.com/feature/featuretags"
+	"github.com/metacubex/tailscale/feature/featuretags"
 )
 
 // Keep is the set of feature/featuretags tags the cmd/tsconnect/wasm

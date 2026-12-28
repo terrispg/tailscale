@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/util/dnsname"
+	"github.com/metacubex/tailscale/util/set"
 	dns "golang.org/x/net/dns/dnsmessage"
-	"tailscale.com/util/dnsname"
-	"tailscale.com/util/set"
 )
 
 // TestTrackNegativeAnswers checks that only authoritative NXDOMAIN answers

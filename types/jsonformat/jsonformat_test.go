@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/go-json-experiment/json"
 	"github.com/google/go-cmp/cmp"
+	"github.com/metacubex/jsonv2"
 )
 
 // All types under test, as they are intended to be used: struct fields

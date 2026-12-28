@@ -7,7 +7,7 @@ import (
 	"go/types"
 	"reflect"
 
-	"tailscale.com/util/set"
+	"github.com/metacubex/tailscale/util/set"
 )
 
 var _ = reflect.Value.IsZero // refer for hot-linking purposes

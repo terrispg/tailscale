@@ -13,11 +13,11 @@ import (
 	"strconv"
 	"strings"
 
-	"golang.org/x/oauth2"
-	"golang.org/x/oauth2/clientcredentials"
-	"tailscale.com/feature"
-	"tailscale.com/internal/client/tailscale"
-	"tailscale.com/util/authretry"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/internal/client/tailscale"
+	"github.com/metacubex/tailscale/tempfork/oauth2"
+	"github.com/metacubex/tailscale/tempfork/oauth2/clientcredentials"
+	"github.com/metacubex/tailscale/util/authretry"
 )
 
 func init() {

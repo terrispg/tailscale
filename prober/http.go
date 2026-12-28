@@ -8,14 +8,14 @@ import (
 	"context"
 	"expvar"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/netip"
 	"time"
 
+	"github.com/metacubex/tailscale/net/netutil"
 	"github.com/prometheus/client_golang/prometheus"
-	"tailscale.com/net/netutil"
 )
 
 const maxHTTPBody = 4 << 20 // MiB

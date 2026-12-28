@@ -6,10 +6,10 @@
 package tslockjsonv1
 
 import (
-	"tailscale.com/cmd/tailscale/jsonoutput"
-	"tailscale.com/cmd/tailscale/tslockjsonv1"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/tka"
+	"github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
+	"github.com/metacubex/tailscale/cmd/tailscale/tslockjsonv1"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/tka"
 )
 
 // StatusResponse returns the current Tailnet Lock status as a JSON object to the CLI,

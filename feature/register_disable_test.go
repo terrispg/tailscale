@@ -13,10 +13,10 @@ import (
 
 	// Link all the features that tailscaled links, so that this test
 	// binary registers the same set that the daemon does.
-	_ "tailscale.com/feature/condregister"
+	_ "github.com/metacubex/tailscale/feature/condregister"
 
-	"tailscale.com/feature"
-	"tailscale.com/net/netcheck"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/netcheck"
 )
 
 // childModeEnv, when set in this test binary's own environment, makes

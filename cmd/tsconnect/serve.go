@@ -10,17 +10,17 @@ import (
 	"embed"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"io/fs"
 	"log"
-	"net/http"
 	"os"
 	"path"
 	"time"
 
-	"tailscale.com/tsweb"
-	"tailscale.com/tsweb/compserve"
-	"tailscale.com/tsweb/vcstime"
+	"github.com/metacubex/tailscale/tsweb"
+	"github.com/metacubex/tailscale/tsweb/compserve"
+	"github.com/metacubex/tailscale/tsweb/vcstime"
 )
 
 //go:embed index.html

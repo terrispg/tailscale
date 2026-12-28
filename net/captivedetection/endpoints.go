@@ -6,15 +6,15 @@ package captivedetection
 import (
 	"cmp"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/url"
 	"slices"
 
+	"github.com/metacubex/tailscale/net/dnsfallback"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/logger"
 	"go4.org/mem"
-	"tailscale.com/net/dnsfallback"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/logger"
 )
 
 // EndpointProvider is an enum that represents the source of an Endpoint.

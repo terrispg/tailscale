@@ -19,8 +19,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/tailcfg"
-	testssh "tailscale.com/tempfork/sshtest/ssh"
+	"github.com/metacubex/tailscale/tailcfg"
+	testssh "github.com/metacubex/tailscale/tempfork/sshtest/ssh"
 )
 
 func TestPolicyRecheckRestrictions(t *testing.T) {

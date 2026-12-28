@@ -29,12 +29,12 @@ import (
 	"sync/atomic"
 	"time"
 
+	"github.com/metacubex/tailscale/net/tsaddr"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/tstest/integration/testcontrol"
+	"github.com/metacubex/tailscale/types/key"
 	"go4.org/mem"
-	"tailscale.com/net/tsaddr"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/tstest/integration/testcontrol"
-	"tailscale.com/types/key"
 )
 
 // SelfUserID is the synthetic [tailcfg.UserID] assigned to the self node and

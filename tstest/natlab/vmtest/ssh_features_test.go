@@ -6,7 +6,7 @@ package vmtest_test
 import (
 	"encoding/json"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"net/netip"
 	"strconv"
 	"strings"
@@ -14,9 +14,9 @@ import (
 	"time"
 
 	"github.com/creachadair/mds/shell"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 // This file has the subtests of TestTailscaleSSH_Ubuntu (and some of

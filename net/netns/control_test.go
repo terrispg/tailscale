@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"testing"
 
-	"tailscale.com/net/netmon"
+	"github.com/metacubex/tailscale/net/netmon"
 )
 
 func TestSetNamespaceControl(t *testing.T) {

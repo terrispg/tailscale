@@ -21,7 +21,7 @@ import (
 	"os"
 	"strings"
 
-	"tailscale.com/util/codegen"
+	"github.com/metacubex/tailscale/util/codegen"
 )
 
 var (

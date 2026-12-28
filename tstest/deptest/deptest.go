@@ -18,7 +18,7 @@ import (
 	"sync"
 	"testing"
 
-	"tailscale.com/util/set"
+	"github.com/metacubex/tailscale/util/set"
 )
 
 type DepChecker struct {

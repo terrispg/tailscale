@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func TestTargetUnixSocketRoundtrip(t *testing.T) {

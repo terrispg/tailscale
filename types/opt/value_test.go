@@ -8,9 +8,9 @@ import (
 	"reflect"
 	"testing"
 
-	jsonv2 "github.com/go-json-experiment/json"
-	"tailscale.com/types/bools"
-	"tailscale.com/util/must"
+	jsonv2 "github.com/metacubex/jsonv2"
+	"github.com/metacubex/tailscale/types/bools"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 var (

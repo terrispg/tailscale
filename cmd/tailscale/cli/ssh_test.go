@@ -14,10 +14,10 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/types/key"
 	"golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/knownhosts"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/types/key"
 )
 
 // newSSHTestKey returns a new ed25519 SSH public key and its

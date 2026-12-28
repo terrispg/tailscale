@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/cmd/tailscale/jsonoutput"
+	"github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
 )
 
 func TestFormat(t *testing.T) {

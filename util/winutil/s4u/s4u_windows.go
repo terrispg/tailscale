@@ -21,11 +21,11 @@ import (
 	"sync/atomic"
 	"unsafe"
 
+	"github.com/metacubex/tailscale/cmd/tailscaled/childproc"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/winutil"
+	"github.com/metacubex/tailscale/util/winutil/conpty"
 	"golang.org/x/sys/windows"
-	"tailscale.com/cmd/tailscaled/childproc"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/winutil"
-	"tailscale.com/util/winutil/conpty"
 )
 
 func init() {

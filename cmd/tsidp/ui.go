@@ -6,15 +6,15 @@ package main
 import (
 	"bytes"
 	_ "embed"
+	"github.com/metacubex/http"
 	"html/template"
 	"log"
-	"net/http"
 	"net/url"
 	"sort"
 	"strings"
 	"time"
 
-	"tailscale.com/util/rands"
+	"github.com/metacubex/tailscale/util/rands"
 )
 
 //go:embed ui-header.html

@@ -7,8 +7,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"tailscale.com/feature/favorites/pintype"
-	"tailscale.com/ipn"
+	"github.com/metacubex/tailscale/feature/favorites/pintype"
+	"github.com/metacubex/tailscale/ipn"
 )
 
 func TestPinsSetAndGet(t *testing.T) {

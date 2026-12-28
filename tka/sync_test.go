@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/google/go-cmp/cmp"
-	"tailscale.com/tstest"
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 // getSyncOffer returns a SyncOffer for the given Chonk.

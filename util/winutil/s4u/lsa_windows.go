@@ -14,10 +14,10 @@ import (
 	"unsafe"
 
 	"github.com/dblohm7/wingoes"
+	"github.com/metacubex/tailscale/types/lazy"
+	"github.com/metacubex/tailscale/util/winutil"
+	"github.com/metacubex/tailscale/util/winutil/winenv"
 	"golang.org/x/sys/windows"
-	"tailscale.com/types/lazy"
-	"tailscale.com/util/winutil"
-	"tailscale.com/util/winutil/winenv"
 )
 
 const (

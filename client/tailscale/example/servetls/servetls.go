@@ -6,12 +6,12 @@
 package main
 
 import (
-	"crypto/tls"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
 	"log"
-	"net/http"
 
-	"tailscale.com/client/local"
+	"github.com/metacubex/tailscale/client/local"
 )
 
 func main() {

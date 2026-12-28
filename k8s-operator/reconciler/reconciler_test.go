@@ -20,8 +20,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client/fake"
 	ctrlreconcile "sigs.k8s.io/controller-runtime/pkg/reconcile"
 
-	"tailscale.com/k8s-operator/reconciler"
-	"tailscale.com/util/clientmetric"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler"
+	"github.com/metacubex/tailscale/util/clientmetric"
 )
 
 func TestFinalizers(t *testing.T) {

@@ -8,13 +8,13 @@ package main
 import (
 	"context"
 	"errors"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"net/netip"
 	"testing"
 
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 type fakeHealthLocalClient struct {

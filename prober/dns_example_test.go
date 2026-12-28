@@ -5,9 +5,9 @@ package prober_test
 
 import (
 	"context"
-	"crypto/tls"
 	"flag"
 	"fmt"
+	"github.com/metacubex/tls"
 	"log"
 	"net"
 	"net/netip"
@@ -15,8 +15,8 @@ import (
 	"os/signal"
 	"time"
 
-	"tailscale.com/prober"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/prober"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 const (

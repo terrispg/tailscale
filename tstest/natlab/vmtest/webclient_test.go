@@ -5,11 +5,11 @@ package vmtest_test
 
 import (
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"strings"
 	"testing"
 
-	"tailscale.com/tstest/natlab/vmtest"
+	"github.com/metacubex/tailscale/tstest/natlab/vmtest"
 )
 
 // TestWebClientLocalAccess verifies that, after enabling the web client on a

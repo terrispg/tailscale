@@ -7,11 +7,11 @@ import (
 	"net/netip"
 	"testing"
 
-	"tailscale.com/net/connreject"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/ipproto"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/net/connreject"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/ipproto"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // newTestExtension returns a fresh extension backed by an isolated

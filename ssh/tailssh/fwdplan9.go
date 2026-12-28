@@ -17,7 +17,7 @@ import (
 	"path/filepath"
 	"strconv"
 
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/logger"
 
 	gliderssh "github.com/tailscale/gliderssh"
 )

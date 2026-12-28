@@ -8,14 +8,14 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"testing"
 	"time"
 
-	"tailscale.com/ipn"
-	"tailscale.com/tstest"
-	"tailscale.com/tstest/integration"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/tstest/integration"
 )
 
 // TestRemoteConfigIntegration verifies that the /remoteapi/localapi/*

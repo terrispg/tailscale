@@ -3,7 +3,7 @@
 
 package ipnserver
 
-import "net/http"
+import "github.com/metacubex/http"
 
 func (s *Server) handleProxyConnectConn(w http.ResponseWriter, r *http.Request) {
 	panic("unreachable")

@@ -13,13 +13,13 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/ipn/ipnstate"
-	. "tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/peercap"
-	"tailscale.com/tstest/deptest"
-	"tailscale.com/types/key"
-	"tailscale.com/types/opt"
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	. "github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
+	"github.com/metacubex/tailscale/tstest/deptest"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/types/opt"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func fieldsOf(t reflect.Type) (fields []string) {

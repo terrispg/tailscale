@@ -16,9 +16,9 @@ import (
 	"os"
 	"path/filepath"
 
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/dns"
 	"golang.org/x/sys/unix"
-	"tailscale.com/feature"
-	"tailscale.com/net/dns"
 )
 
 func init() {

@@ -9,7 +9,7 @@ package tsclient
 import (
 	"context"
 
-	"tailscale.com/client/tailscale/v2"
+	"github.com/metacubex/tailscale/client/tailscale/v2"
 )
 
 type (

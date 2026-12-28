@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"tailscale.com/drive"
+	"github.com/metacubex/tailscale/drive"
 )
 
 // Unicode filenames from https://github.com/tailscale/tailscale/issues/15020,

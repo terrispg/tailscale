@@ -6,12 +6,12 @@ package compositedav
 import (
 	"bytes"
 	"fmt"
+	"github.com/metacubex/http"
 	"math"
-	"net/http"
 	"regexp"
 	"strings"
 
-	"tailscale.com/drive/driveimpl/shared"
+	"github.com/metacubex/tailscale/drive/driveimpl/shared"
 )
 
 var (

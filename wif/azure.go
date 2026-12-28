@@ -8,16 +8,16 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/url"
 	"os"
 	"path"
 	"strings"
 	"time"
 
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // Azure support covers three ways a workload can obtain a Microsoft Entra

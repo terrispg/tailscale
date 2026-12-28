@@ -5,15 +5,15 @@
 package main
 
 import (
-	"crypto/tls"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"html"
 	"log"
-	"net/http"
 	"strings"
 
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 var (

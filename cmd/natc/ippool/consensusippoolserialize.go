@@ -11,9 +11,9 @@ import (
 	"net/netip"
 
 	"github.com/hashicorp/raft"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/tailcfg"
 	"go4.org/netipx"
-	"tailscale.com/syncs"
-	"tailscale.com/tailcfg"
 )
 
 // Snapshot and Restore enable the raft lib to do log compaction.

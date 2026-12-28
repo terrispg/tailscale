@@ -10,9 +10,9 @@ package tsnet
 // Build with the ts_omit_acme tag to omit it.
 
 import (
-	"crypto/tls"
+	"github.com/metacubex/tls"
 
-	_ "tailscale.com/feature/acme"
+	_ "github.com/metacubex/tailscale/feature/acme"
 )
 
 // getCert is the GetCertificate function used by ListenTLS and ListenFunnel.

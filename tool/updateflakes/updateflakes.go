@@ -24,16 +24,16 @@ import (
 	"errors"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"io/fs"
 	"log"
-	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
 	"strings"
 
+	"github.com/metacubex/tailscale/cmd/nardump/nardump"
 	"golang.org/x/sync/errgroup"
-	"tailscale.com/cmd/nardump/nardump"
 )
 
 const (

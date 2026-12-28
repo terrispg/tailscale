@@ -8,23 +8,23 @@ package cli
 import (
 	"cmp"
 	"context"
-	"crypto/tls"
 	_ "embed"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/cgi"
+	"github.com/metacubex/tls"
 	"log"
 	"net"
-	"net/http"
-	"net/http/cgi"
 	"net/netip"
 	"os"
 	"os/signal"
 	"strings"
 
+	"github.com/metacubex/tailscale/client/web"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tsconst"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/client/web"
-	"tailscale.com/ipn"
-	"tailscale.com/tsconst"
 )
 
 func init() {

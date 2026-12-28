@@ -9,7 +9,7 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/util/coalescedop"
+	"github.com/metacubex/tailscale/util/coalescedop"
 )
 
 func TestSingleCall(t *testing.T) {

@@ -7,9 +7,9 @@ package tailscale
 
 import (
 	"context"
-	"crypto/tls"
+	"github.com/metacubex/tls"
 
-	"tailscale.com/client/local"
+	"github.com/metacubex/tailscale/client/local"
 )
 
 // GetCertificate is an alias for [tailscale.com/client/local.GetCertificate].

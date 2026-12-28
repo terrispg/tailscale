@@ -6,9 +6,9 @@ package e2e
 import (
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"strings"
 	"testing"
 	"time"
@@ -16,10 +16,10 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	"tailscale.com/client/tailscale/v2"
-	kube "tailscale.com/k8s-operator"
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/client/tailscale/v2"
+	kube "github.com/metacubex/tailscale/k8s-operator"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 const egressPort = 80

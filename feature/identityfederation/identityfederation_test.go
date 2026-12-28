@@ -5,12 +5,12 @@ package identityfederation
 
 import (
 	"context"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"strings"
 	"testing"
 
-	"tailscale.com/internal/client/tailscale"
+	"github.com/metacubex/tailscale/internal/client/tailscale"
 )
 
 func TestResolveAuthKey(t *testing.T) {

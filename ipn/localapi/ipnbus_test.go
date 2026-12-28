@@ -6,8 +6,8 @@ package localapi_test
 import (
 	"testing"
 
-	"tailscale.com/ipn"
-	"tailscale.com/ipn/lapitest"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/ipn/lapitest"
 )
 
 func TestResumeIPNBus(t *testing.T) {

@@ -5,12 +5,12 @@ package compserve
 
 import (
 	"bufio"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"strings"
 
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // CompressWriter wraps w so that its response body is transparently

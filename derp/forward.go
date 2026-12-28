@@ -7,7 +7,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 // forwardBufSize is how many bytes of forward packet frames a

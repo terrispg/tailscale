@@ -18,13 +18,13 @@ import (
 	"k8s.io/client-go/tools/record"
 	"sigs.k8s.io/yaml"
 
-	operatorutils "tailscale.com/k8s-operator"
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/k8s-operator/reconciler"
-	"tailscale.com/k8s-operator/reconciler/nameserver"
-	"tailscale.com/k8s-operator/reconciler/reconcilertest"
-	"tailscale.com/tstest"
-	"tailscale.com/util/mak"
+	operatorutils "github.com/metacubex/tailscale/k8s-operator"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/nameserver"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/reconcilertest"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 var (

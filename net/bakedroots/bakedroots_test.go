@@ -4,15 +4,15 @@
 package bakedroots
 
 import (
-	"crypto/tls"
 	"flag"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
-	"net/http"
 	"slices"
 	"testing"
 	"time"
 
-	"tailscale.com/util/cibuild"
+	"github.com/metacubex/tailscale/util/cibuild"
 )
 
 func TestBakedInRoots(t *testing.T) {

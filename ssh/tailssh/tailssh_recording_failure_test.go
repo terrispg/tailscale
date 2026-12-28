@@ -11,9 +11,9 @@ import (
 	"encoding/binary"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/netip"
 	"runtime"
 	"strings"
@@ -21,12 +21,12 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/net/memnet"
+	"github.com/metacubex/tailscale/tailcfg"
+	testssh "github.com/metacubex/tailscale/tempfork/sshtest/ssh"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/util/must"
 	"github.com/pkg/sftp"
-	"tailscale.com/net/memnet"
-	"tailscale.com/tailcfg"
-	testssh "tailscale.com/tempfork/sshtest/ssh"
-	"tailscale.com/tstest"
-	"tailscale.com/util/must"
 )
 
 type blockingRecordingNotifyState struct {

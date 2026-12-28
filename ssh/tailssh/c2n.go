@@ -8,16 +8,16 @@ package tailssh
 import (
 	"bytes"
 	"encoding/json"
-	"net/http"
+	"github.com/metacubex/http"
 	"os/exec"
 	"runtime"
 	"slices"
 
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/util/lineiter"
+	"github.com/metacubex/tailscale/util/set"
 	"go4.org/mem"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/tailcfg"
-	"tailscale.com/util/lineiter"
-	"tailscale.com/util/set"
 )
 
 // hookLocalUsernames, if non-nil, lists the local user accounts on

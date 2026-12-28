@@ -8,8 +8,8 @@ package sockopts
 import (
 	"testing"
 
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/sys/unix"
-	"tailscale.com/tstest"
 )
 
 func TestBindUDPGroup(t *testing.T) {

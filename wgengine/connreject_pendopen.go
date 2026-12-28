@@ -6,9 +6,9 @@
 package wgengine
 
 import (
-	"tailscale.com/net/connreject"
-	"tailscale.com/net/flowtrack"
-	"tailscale.com/net/packet"
+	"github.com/metacubex/tailscale/net/connreject"
+	"github.com/metacubex/tailscale/net/flowtrack"
+	"github.com/metacubex/tailscale/net/packet"
 )
 
 // notifyConnRejectTSMPRecv emits an Outgoing-direction event derived

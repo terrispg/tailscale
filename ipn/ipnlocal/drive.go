@@ -8,19 +8,19 @@ package ipnlocal
 import (
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"iter"
-	"net/http"
 	"net/netip"
 	"os"
 	"slices"
 
-	"tailscale.com/drive"
-	"tailscale.com/ipn"
-	"tailscale.com/tailcfg/peercap"
-	"tailscale.com/types/logger"
-	"tailscale.com/types/views"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/drive"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/types/views"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 func init() {

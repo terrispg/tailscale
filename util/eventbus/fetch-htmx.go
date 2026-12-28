@@ -13,9 +13,9 @@ import (
 	"crypto/sha512"
 	"encoding/base64"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"os"
 )
 

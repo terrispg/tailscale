@@ -8,10 +8,10 @@ package magicsock
 import (
 	"errors"
 
+	"github.com/metacubex/tailscale/disco"
+	"github.com/metacubex/tailscale/net/sockopts"
+	"github.com/metacubex/tailscale/net/tstun"
 	"golang.org/x/sys/unix"
-	"tailscale.com/disco"
-	"tailscale.com/net/sockopts"
-	"tailscale.com/net/tstun"
 )
 
 // Peer path MTU routines shared by platforms that implement it.

@@ -8,8 +8,8 @@ import (
 	"net/netip"
 	"slices"
 
-	"github.com/tailscale/wireguard-go/device"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale-wireguard-go/device"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 //go:generate go run tailscale.com/cmd/cloner -type=Config

@@ -20,7 +20,7 @@ import (
 	"sync"
 	"testing"
 
-	"tailscale.com/util/mak"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 // FlakyTestLogMessage is a sentinel value that is printed to stderr when a

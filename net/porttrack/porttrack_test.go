@@ -7,8 +7,8 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"testing"
 )
 

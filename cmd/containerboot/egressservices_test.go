@@ -9,8 +9,8 @@ import (
 	"cmp"
 	"context"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/netip"
 	"reflect"
 	"strings"
@@ -18,12 +18,12 @@ import (
 	"testing"
 	"time"
 
-	kubeutils "tailscale.com/k8s-operator"
-	"tailscale.com/kube/egressservices"
-	"tailscale.com/kube/kubetypes"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/views"
-	"tailscale.com/util/linuxfw"
+	kubeutils "github.com/metacubex/tailscale/k8s-operator"
+	"github.com/metacubex/tailscale/kube/egressservices"
+	"github.com/metacubex/tailscale/kube/kubetypes"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/views"
+	"github.com/metacubex/tailscale/util/linuxfw"
 )
 
 func Test_updatesForSvc(t *testing.T) {

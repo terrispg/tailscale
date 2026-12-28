@@ -9,9 +9,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/util/cibuild"
+	"github.com/metacubex/tailscale/util/must"
 	"golang.org/x/sys/unix"
-	"tailscale.com/util/cibuild"
-	"tailscale.com/util/must"
 )
 
 // TestReplySourceAddr verifies that an echo server using this package

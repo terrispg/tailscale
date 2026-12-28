@@ -11,8 +11,8 @@ import (
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -21,10 +21,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/tsconst/wintun"
 	"golang.org/x/sys/windows/svc"
 	"golang.org/x/sys/windows/svc/mgr"
-	"tailscale.com/syncs"
-	"tailscale.com/tsconst/wintun"
 )
 
 // serviceName is the Windows service tailscaled installs itself as.

@@ -4,12 +4,12 @@
 package clientupdate
 
 import (
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"testing"
 
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // TestServeUpdateInstallRequiresWrite verifies that the update/install

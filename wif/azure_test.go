@@ -6,8 +6,8 @@ package wif
 import (
 	"context"
 	"encoding/json"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"os"
 	"path/filepath"
 	"strings"

@@ -10,18 +10,18 @@ import (
 	"crypto/sha256"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"net/netip"
 	"strings"
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/net/memnet"
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/h2c"
-	"tailscale.com/net/memnet"
 )
 
 func TestConnectToRecorder(t *testing.T) {

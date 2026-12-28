@@ -8,8 +8,8 @@ import (
 	"cmp"
 	"expvar"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"os"
 	"path/filepath"
 	"reflect"
@@ -22,9 +22,9 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"tailscale.com/metrics"
-	"tailscale.com/syncs"
-	"tailscale.com/version"
+	"github.com/metacubex/tailscale/metrics"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/version"
 )
 
 // StaticStringVar returns a new expvar.Var that always returns s.

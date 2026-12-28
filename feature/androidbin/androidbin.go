@@ -44,9 +44,9 @@ import (
 	"runtime"
 	"time"
 
-	"tailscale.com/net/netmon"
+	"github.com/metacubex/tailscale/net/netmon"
 
-	_ "tailscale.com/feature/androiddns"
+	_ "github.com/metacubex/tailscale/feature/androiddns"
 )
 
 // fallbackInterfaces implements netmon.HookInterfacesFallback. It

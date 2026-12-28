@@ -10,7 +10,7 @@ import (
 	"os"
 	"os/exec"
 
-	"tailscale.com/cmd/tailscale/tslockjsonv1"
+	"github.com/metacubex/tailscale/cmd/tailscale/tslockjsonv1"
 )
 
 func ExampleLogResponse() {

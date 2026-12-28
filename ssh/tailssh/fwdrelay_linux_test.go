@@ -17,11 +17,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/net/memnet"
+	"github.com/metacubex/tailscale/tailcfg"
+	testssh "github.com/metacubex/tailscale/tempfork/sshtest/ssh"
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/sys/unix"
-	"tailscale.com/net/memnet"
-	"tailscale.com/tailcfg"
-	testssh "tailscale.com/tempfork/sshtest/ssh"
-	"tailscale.com/tstest"
 )
 
 // TestFwdDialRelayCloseReapsChild leaves the service open and completely

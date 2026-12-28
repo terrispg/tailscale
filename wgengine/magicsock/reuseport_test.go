@@ -10,8 +10,8 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/tstest"
-	"tailscale.com/types/nettype"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/nettype"
 )
 
 func TestUDPSockets(t *testing.T) {

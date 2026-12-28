@@ -5,7 +5,7 @@
 
 package main // import "tailscale.com/cmd/tailscaled"
 
-import "tailscale.com/logpolicy"
+import "github.com/metacubex/tailscale/logpolicy"
 
 func isWindowsService() bool { return false }
 

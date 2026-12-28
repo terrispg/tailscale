@@ -9,7 +9,7 @@ import (
 	"net"
 	"syscall"
 
-	"tailscale.com/derp/derpserver"
+	"github.com/metacubex/tailscale/derp/derpserver"
 )
 
 // controlTCPSaveSyn is a no-op on platforms without TCP_SAVE_SYN.

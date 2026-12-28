@@ -8,19 +8,19 @@ package controlhttpserver
 import (
 	"context"
 	"encoding/base64"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
-	"net/http"
-	"net/http/httptest"
 	"net/url"
 	"testing"
 	"time"
 
 	"github.com/coder/websocket"
-	"tailscale.com/control/controlbase"
-	"tailscale.com/control/controlhttp/controlhttpcommon"
-	"tailscale.com/net/wsconn"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/control/controlbase"
+	"github.com/metacubex/tailscale/control/controlhttp/controlhttpcommon"
+	"github.com/metacubex/tailscale/net/wsconn"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 // TestAcceptWebsocketConnOutlivesHandler tests that a conn accepted over the

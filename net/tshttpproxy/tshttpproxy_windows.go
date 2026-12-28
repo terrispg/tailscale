@@ -7,8 +7,8 @@ import (
 	"context"
 	"encoding/base64"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"net/url"
 	"runtime"
 	"strings"
@@ -19,13 +19,13 @@ import (
 
 	"github.com/alexbrainman/sspi/negotiate"
 	"github.com/dblohm7/wingoes"
+	"github.com/metacubex/tailscale/hostinfo"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/clientmetric"
+	"github.com/metacubex/tailscale/util/cmpver"
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/registry"
-	"tailscale.com/hostinfo"
-	"tailscale.com/syncs"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/clientmetric"
-	"tailscale.com/util/cmpver"
 )
 
 func init() {

@@ -9,7 +9,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"tailscale.com/ipn"
+	"github.com/metacubex/tailscale/ipn"
 )
 
 type shutdownTestSSHServer struct {

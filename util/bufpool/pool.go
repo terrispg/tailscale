@@ -35,7 +35,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"tailscale.com/metrics"
+	"github.com/metacubex/tailscale/metrics"
 )
 
 // ErrInsufficientCapacity indicates that [Get] and [Pool.Get] could not acquire

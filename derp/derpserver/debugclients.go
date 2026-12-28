@@ -8,8 +8,8 @@ import (
 	"container/heap"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"html/template"
-	"net/http"
 	"net/netip"
 	"net/url"
 	"slices"
@@ -17,7 +17,7 @@ import (
 	"strings"
 	"time"
 
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 const (

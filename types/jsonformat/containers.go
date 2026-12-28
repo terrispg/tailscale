@@ -4,8 +4,8 @@
 package jsonformat
 
 import (
-	"github.com/go-json-experiment/json"
-	"github.com/go-json-experiment/json/jsontext"
+	"github.com/metacubex/jsonv2"
+	"github.com/metacubex/jsonv2/jsontext"
 )
 
 // SliceEmitEmpty is a generic slice where nil marshals as an empty JSON array.

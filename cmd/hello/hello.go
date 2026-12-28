@@ -7,7 +7,7 @@ package main // import "tailscale.com/cmd/hello"
 import (
 	"log"
 
-	"tailscale.com/cmd/hello/helloserver"
+	"github.com/metacubex/tailscale/cmd/hello/helloserver"
 )
 
 func main() {

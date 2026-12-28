@@ -8,13 +8,13 @@ import (
 	"sync"
 	"time"
 
-	"tailscale.com/health"
-	"tailscale.com/ipn"
-	"tailscale.com/tsconst"
-	"tailscale.com/tstime/mono"
-	"tailscale.com/types/key"
-	"tailscale.com/wgengine/magicsock"
-	"tailscale.com/wgengine/wgint"
+	"github.com/metacubex/tailscale/health"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tsconst"
+	"github.com/metacubex/tailscale/tstime/mono"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/wgengine/magicsock"
+	"github.com/metacubex/tailscale/wgengine/wgint"
 )
 
 const exitNodeResponseTimeout = time.Minute

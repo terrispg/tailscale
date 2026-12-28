@@ -7,18 +7,18 @@ package cloudenv
 import (
 	"context"
 	"encoding/json"
+	"github.com/metacubex/http"
 	"log"
 	"math/rand/v2"
 	"net"
-	"net/http"
 	"os"
 	"runtime"
 	"strings"
 	"time"
 
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/syncs"
-	"tailscale.com/types/lazy"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/types/lazy"
 )
 
 // CommonNonRoutableMetadataIP is the IP address of the metadata server

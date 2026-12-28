@@ -8,9 +8,9 @@ package ipnlocal
 import (
 	"net/netip"
 
-	"tailscale.com/types/appctype"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/eventbus"
+	"github.com/metacubex/tailscale/types/appctype"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/eventbus"
 )
 
 // appcAppConnector stands in for [tailscale.com/appc.AppConnector] in

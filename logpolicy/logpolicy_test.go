@@ -5,17 +5,17 @@ package logpolicy
 
 import (
 	"context"
-	"net/http"
+	"github.com/metacubex/http"
 	"net/netip"
 	"os"
 	"reflect"
 	"sync/atomic"
 	"testing"
 
-	"tailscale.com/logtail"
-	"tailscale.com/net/dnscache"
-	"tailscale.com/net/memnet"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/logtail"
+	"github.com/metacubex/tailscale/net/dnscache"
+	"github.com/metacubex/tailscale/net/memnet"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func resetLogTarget() {

@@ -9,12 +9,12 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"time"
 
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 type joinRequest struct {

@@ -5,9 +5,9 @@ package ipnserver
 
 import (
 	"context"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/ipn/ipnauth"
+	"github.com/metacubex/tailscale/ipn/ipnauth"
 )
 
 // BlockWhileInUseByOtherForTest blocks while the actor can't connect to the server because

@@ -24,14 +24,14 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client/interceptor"
 	"sigs.k8s.io/controller-runtime/pkg/reconcile"
 
-	operatorutils "tailscale.com/k8s-operator"
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/k8s-operator/reconciler"
-	"tailscale.com/k8s-operator/reconciler/dnsrecords"
-	"tailscale.com/k8s-operator/reconciler/nameserver"
-	"tailscale.com/k8s-operator/reconciler/reconcilertest"
-	"tailscale.com/kube/kubetypes"
-	"tailscale.com/tstest"
+	operatorutils "github.com/metacubex/tailscale/k8s-operator"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/dnsrecords"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/nameserver"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/reconcilertest"
+	"github.com/metacubex/tailscale/kube/kubetypes"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 const (

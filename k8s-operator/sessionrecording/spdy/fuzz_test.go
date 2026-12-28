@@ -9,15 +9,15 @@ import (
 	"bytes"
 	"compress/zlib"
 	"encoding/binary"
-	"net/http"
+	"github.com/metacubex/http"
 	"slices"
 	"strings"
 	"testing"
 
+	"github.com/metacubex/tailscale/k8s-operator/sessionrecording/fakes"
+	"github.com/metacubex/tailscale/k8s-operator/sessionrecording/tsrecorder"
+	"github.com/metacubex/tailscale/tstest"
 	"go.uber.org/zap"
-	"tailscale.com/k8s-operator/sessionrecording/fakes"
-	"tailscale.com/k8s-operator/sessionrecording/tsrecorder"
-	"tailscale.com/tstest"
 )
 
 // fuzzLog is a discarding logger, needed for fuzz speed.

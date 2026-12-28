@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync"
 
-	"tailscale.com/envknob"
-	"tailscale.com/util/set"
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/util/set"
 )
 
 // disabledEnv is the TS_DISABLE_FEATURE environment variable: a comma

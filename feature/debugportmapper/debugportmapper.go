@@ -8,20 +8,20 @@ package debugportmapper
 import (
 	"context"
 	"fmt"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"net/netip"
 	"strings"
 	"sync"
 	"time"
 
-	"tailscale.com/feature"
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/net/netmon"
-	"tailscale.com/net/portmapper"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/def"
-	"tailscale.com/util/eventbus"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/net/netmon"
+	"github.com/metacubex/tailscale/net/portmapper"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/def"
+	"github.com/metacubex/tailscale/util/eventbus"
 )
 
 func init() {

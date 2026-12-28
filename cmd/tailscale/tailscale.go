@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"tailscale.com/cmd/tailscale/cli"
+	"github.com/metacubex/tailscale/cmd/tailscale/cli"
 )
 
 func main() {

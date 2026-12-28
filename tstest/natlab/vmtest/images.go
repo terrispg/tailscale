@@ -8,16 +8,16 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
 	"strings"
 
+	"github.com/metacubex/tailscale/feature/featuretags"
 	"github.com/ulikunitz/xz"
-	"tailscale.com/feature/featuretags"
 )
 
 // LinuxFamily classifies a Linux distro by the conventions that affect how we

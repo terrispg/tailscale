@@ -10,13 +10,13 @@ import (
 	"net/netip"
 	"sync/atomic"
 
-	"tailscale.com/control/controlknobs"
-	"tailscale.com/net/batching"
-	"tailscale.com/net/netaddr"
-	"tailscale.com/net/packet"
-	"tailscale.com/net/sockopts"
-	"tailscale.com/syncs"
-	"tailscale.com/types/nettype"
+	"github.com/metacubex/tailscale/control/controlknobs"
+	"github.com/metacubex/tailscale/net/batching"
+	"github.com/metacubex/tailscale/net/netaddr"
+	"github.com/metacubex/tailscale/net/packet"
+	"github.com/metacubex/tailscale/net/sockopts"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/types/nettype"
 )
 
 // socketGroup contains sockets sharing one port.

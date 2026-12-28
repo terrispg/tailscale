@@ -7,20 +7,20 @@
 package compositedav
 
 import (
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httputil"
 	"log"
-	"net/http"
-	"net/http/httputil"
 	"net/url"
 	"path"
 	"slices"
 	"strings"
 	"sync"
 
+	"github.com/metacubex/tailscale/drive/driveimpl/dirfs"
+	"github.com/metacubex/tailscale/drive/driveimpl/shared"
+	"github.com/metacubex/tailscale/tstime"
+	"github.com/metacubex/tailscale/types/logger"
 	"github.com/tailscale/xnet/webdav"
-	"tailscale.com/drive/driveimpl/dirfs"
-	"tailscale.com/drive/driveimpl/shared"
-	"tailscale.com/tstime"
-	"tailscale.com/types/logger"
 )
 
 // Child is a child folder of this compositedav.

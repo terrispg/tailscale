@@ -10,9 +10,9 @@ import (
 	"os"
 	"sync"
 
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/testenv"
 	"go4.org/mem"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/testenv"
 )
 
 type testLogWriter struct {

@@ -27,11 +27,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/crypto/ssh"
 	"golang.org/x/crypto/ssh/agent"
-	"tailscale.com/envknob"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest"
 )
 
 // This file tests TCP, Unix socket, and agent forwarding end to end

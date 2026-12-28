@@ -9,8 +9,8 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"os"
 	"path"
 	"path/filepath"
@@ -18,7 +18,7 @@ import (
 	"strconv"
 	"strings"
 
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // versionRE matches a concrete X.Y.Z release version.

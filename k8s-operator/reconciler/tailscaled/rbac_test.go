@@ -16,8 +16,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/client/interceptor"
 
-	"tailscale.com/k8s-operator/reconciler/reconcilertest"
-	"tailscale.com/k8s-operator/reconciler/tailscaled"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/reconcilertest"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler/tailscaled"
 )
 
 func TestEnsureRBAC(t *testing.T) {

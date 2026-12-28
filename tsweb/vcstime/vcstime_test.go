@@ -5,10 +5,10 @@ package vcstime
 
 import (
 	"embed"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"io/fs"
-	"net/http"
-	"net/http/httptest"
 	"runtime/debug"
 	"strings"
 	"testing"

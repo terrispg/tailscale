@@ -18,9 +18,9 @@ import (
 	"slices"
 	"strings"
 
-	"tailscale.com/util/codegen"
-	"tailscale.com/util/mak"
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/codegen"
+	"github.com/metacubex/tailscale/util/mak"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 const viewTemplateStr = `{{define "common"}}

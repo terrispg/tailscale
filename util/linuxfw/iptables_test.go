@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/tstest"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // TestNewIPTablesRunnerIP6TablesInitFailure checks that a present but

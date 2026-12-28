@@ -12,9 +12,9 @@ package compserve
 import (
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"io/fs"
-	"net/http"
 	"strconv"
 	"strings"
 	"time"

@@ -7,9 +7,9 @@ import (
 	"context"
 	"testing"
 
-	"tailscale.com/control/controlclient"
-	"tailscale.com/ipn"
-	"tailscale.com/ipn/ipnauth"
+	"github.com/metacubex/tailscale/control/controlclient"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/ipn/ipnauth"
 )
 
 // TestBeginLoginReusesAuthURL verifies that a repeated login request does not

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/util/codegen"
+	"github.com/metacubex/tailscale/util/codegen"
 )
 
 // TestNamedMapWithView tests that a named map type with a user-supplied

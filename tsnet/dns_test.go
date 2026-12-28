@@ -6,9 +6,9 @@ package tsnet
 import (
 	"errors"
 	"fmt"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http/httptest"
 	"net/netip"
 	"slices"
 	"strings"
@@ -18,14 +18,14 @@ import (
 
 	dnsmessage "golang.org/x/net/dns/dnsmessage"
 
-	"tailscale.com/ipn/store/mem"
-	"tailscale.com/net/netns"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest"
-	"tailscale.com/tstest/integration"
-	"tailscale.com/tstest/integration/testcontrol"
-	"tailscale.com/types/dnstype"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/ipn/store/mem"
+	"github.com/metacubex/tailscale/net/netns"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/tstest/integration"
+	"github.com/metacubex/tailscale/tstest/integration/testcontrol"
+	"github.com/metacubex/tailscale/types/dnstype"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // fakeUpstreamDNS serves UDP queries for split DNS and global resolver tests.

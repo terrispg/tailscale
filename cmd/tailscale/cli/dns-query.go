@@ -16,7 +16,7 @@ import (
 	"github.com/peterbourgon/ff/v3/ffcli"
 	"golang.org/x/net/dns/dnsmessage"
 
-	"tailscale.com/cmd/tailscale/tsdnsjsonv0"
+	"github.com/metacubex/tailscale/cmd/tailscale/tsdnsjsonv0"
 )
 
 var dnsQueryArgs struct {

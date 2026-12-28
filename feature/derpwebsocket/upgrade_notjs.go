@@ -8,14 +8,14 @@ package derpwebsocket
 import (
 	"context"
 	"errors"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"sync/atomic"
 
 	"github.com/coder/websocket"
-	"tailscale.com/derp/derphttp"
-	"tailscale.com/feature"
-	"tailscale.com/net/wsconn"
+	"github.com/metacubex/tailscale/derp/derphttp"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/wsconn"
 )
 
 func init() {

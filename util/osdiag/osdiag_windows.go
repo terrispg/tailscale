@@ -14,11 +14,11 @@ import (
 
 	"github.com/dblohm7/wingoes/com"
 	"github.com/dblohm7/wingoes/pe"
+	"github.com/metacubex/tailscale/util/osdiag/internal/wsc"
+	"github.com/metacubex/tailscale/util/winutil"
+	"github.com/metacubex/tailscale/util/winutil/authenticode"
 	"golang.org/x/sys/windows"
 	"golang.org/x/sys/windows/registry"
-	"tailscale.com/util/osdiag/internal/wsc"
-	"tailscale.com/util/winutil"
-	"tailscale.com/util/winutil/authenticode"
 )
 
 var (

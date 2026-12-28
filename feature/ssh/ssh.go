@@ -8,8 +8,8 @@
 package ssh
 
 import (
-	"tailscale.com/feature"
-	"tailscale.com/ssh/tailssh"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ssh/tailssh"
 )
 
 func init() {

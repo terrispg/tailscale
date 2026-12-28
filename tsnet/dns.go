@@ -10,9 +10,9 @@ import (
 
 	dnsmessage "golang.org/x/net/dns/dnsmessage"
 
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/types/netmap"
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/types/netmap"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 // LookupIP resolves host using the tailnet's DNS configuration: MagicDNS,

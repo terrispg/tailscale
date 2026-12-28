@@ -6,13 +6,13 @@ package netutil
 
 import (
 	"bufio"
-	"crypto/tls"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
 	"net"
-	"net/http"
 	"time"
 
-	"tailscale.com/syncs"
+	"github.com/metacubex/tailscale/syncs"
 )
 
 // NewDefaultTransport returns a new *http.Transport configured identically to

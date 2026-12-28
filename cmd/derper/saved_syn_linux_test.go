@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/derp/derpserver"
+	"github.com/metacubex/tailscale/net/ktimeout"
+	"github.com/metacubex/tailscale/types/key"
 	"golang.org/x/sys/unix"
-	"tailscale.com/derp/derpserver"
-	"tailscale.com/net/ktimeout"
-	"tailscale.com/types/key"
 )
 
 func TestTCPSaveSynListenConfig(t *testing.T) {

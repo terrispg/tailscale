@@ -7,12 +7,12 @@ import (
 	"fmt"
 	"testing"
 
-	extwgconn "github.com/tailscale/wireguard-go/conn"
-	extwgdevice "github.com/tailscale/wireguard-go/device"
-	"github.com/tailscale/wireguard-go/tun/tuntest"
+	extwgconn "github.com/metacubex/tailscale-wireguard-go/conn"
+	extwgdevice "github.com/metacubex/tailscale-wireguard-go/device"
+	"github.com/metacubex/tailscale-wireguard-go/tun/tuntest"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/wgengine/wglog"
 	"go4.org/mem"
-	"tailscale.com/types/key"
-	"tailscale.com/wgengine/wglog"
 )
 
 func TestLogger(t *testing.T) {

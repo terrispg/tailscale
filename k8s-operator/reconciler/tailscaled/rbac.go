@@ -16,7 +16,7 @@ import (
 	"k8s.io/apimachinery/pkg/types"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 
-	"tailscale.com/k8s-operator/reconciler"
+	"github.com/metacubex/tailscale/k8s-operator/reconciler"
 )
 
 // proxiesServiceAccountName is the ServiceAccount installed alongside the operator whose imagePullSecrets are

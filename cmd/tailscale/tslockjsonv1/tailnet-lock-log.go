@@ -5,7 +5,7 @@
 
 package tslockjsonv1
 
-import "tailscale.com/cmd/tailscale/jsonoutput"
+import "github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
 
 // LogResponse is the full Tailnet Lock log output collected from the local Tailscale daemon.
 type LogResponse struct {

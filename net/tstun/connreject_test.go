@@ -8,13 +8,13 @@ package tstun
 import (
 	"testing"
 
+	"github.com/metacubex/tailscale/net/connreject"
+	"github.com/metacubex/tailscale/net/packet"
+	"github.com/metacubex/tailscale/types/ipproto"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/wgengine/filter"
 	"go4.org/netipx"
-	"tailscale.com/net/connreject"
-	"tailscale.com/net/packet"
-	"tailscale.com/types/ipproto"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/eventbus/eventbustest"
-	"tailscale.com/wgengine/filter"
 )
 
 // TestOutboundTSMPRecordsRejection verifies that when an inbound TCP4 SYN

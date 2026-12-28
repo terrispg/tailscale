@@ -9,18 +9,18 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"net/url"
 	"strconv"
 	"strings"
 	"time"
 
-	"golang.org/x/oauth2"
-	"tailscale.com/feature"
-	"tailscale.com/internal/client/tailscale"
-	"tailscale.com/ipn"
-	"tailscale.com/util/authretry"
-	"tailscale.com/wif"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/internal/client/tailscale"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tempfork/oauth2"
+	"github.com/metacubex/tailscale/util/authretry"
+	"github.com/metacubex/tailscale/wif"
 )
 
 func init() {

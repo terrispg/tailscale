@@ -12,16 +12,16 @@ package main
 
 import (
 	"flag"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"net/netip"
 	"net/url"
 	"os"
 	"strings"
 
 	"github.com/coreos/go-systemd/activation"
-	"tailscale.com/client/tailscale"
+	"github.com/metacubex/tailscale/client/tailscale"
 )
 
 var (

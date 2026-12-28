@@ -8,13 +8,13 @@ package reconcilertest
 import (
 	"context"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"slices"
 	"sync"
 
-	tailscaleclient "tailscale.com/client/tailscale/v2"
+	tailscaleclient "github.com/metacubex/tailscale/client/tailscale/v2"
 
-	"tailscale.com/k8s-operator/tsclient"
+	"github.com/metacubex/tailscale/k8s-operator/tsclient"
 )
 
 // FakeClient is a tsclient.Client that records the calls a reconciler makes to the Tailscale API and serves canned

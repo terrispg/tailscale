@@ -16,11 +16,11 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/logger"
 	gliderssh "github.com/tailscale/gliderssh"
 	"golang.org/x/sys/unix"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/logger"
 )
 
 func TestMergeForwardedEnv(t *testing.T) {

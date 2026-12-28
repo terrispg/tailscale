@@ -13,8 +13,8 @@ import (
 	"net/netip"
 	"slices"
 
+	"github.com/metacubex/tailscale/net/udprelay/status"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/net/udprelay/status"
 )
 
 func init() {

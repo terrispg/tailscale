@@ -13,9 +13,9 @@ package tailssh
 
 import (
 	"errors"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/netip"
 	"os"
 	"strings"
@@ -24,12 +24,12 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/envknob"
-	"tailscale.com/net/memnet"
-	"tailscale.com/tailcfg"
-	testssh "tailscale.com/tempfork/sshtest/ssh"
-	"tailscale.com/tstest"
-	"tailscale.com/types/netmap"
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/net/memnet"
+	"github.com/metacubex/tailscale/tailcfg"
+	testssh "github.com/metacubex/tailscale/tempfork/sshtest/ssh"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/netmap"
 )
 
 // policyFlipper is a localState whose matching rule can be swapped at

@@ -16,10 +16,10 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/tailscale/wireguard-go/conn"
-	"tailscale.com/health"
-	"tailscale.com/types/nettype"
-	"tailscale.com/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale-wireguard-go/conn"
+	"github.com/metacubex/tailscale/health"
+	"github.com/metacubex/tailscale/types/nettype"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
 )
 
 // scriptedPacketConn returns scripted errors; nil yields an empty datagram.

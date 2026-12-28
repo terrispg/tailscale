@@ -7,10 +7,10 @@ import (
 	"context"
 	"encoding/xml"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"net/netip"
 	"reflect"
 	"regexp"
@@ -21,8 +21,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/net/portmapper/portmappertype"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/net/portmapper/portmappertype"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 // Google Wifi

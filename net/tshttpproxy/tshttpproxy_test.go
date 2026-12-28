@@ -4,7 +4,7 @@
 package tshttpproxy
 
 import (
-	"net/http"
+	"github.com/metacubex/http"
 	"net/url"
 	"os"
 	"runtime"
@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func TestGetAuthHeaderNoResult(t *testing.T) {

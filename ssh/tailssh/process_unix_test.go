@@ -19,10 +19,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/logger"
 	gliderssh "github.com/tailscale/gliderssh"
 	gossh "golang.org/x/crypto/ssh"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/logger"
 )
 
 // agentFwdConn is a gossh.Conn stub: ForwardAgentConnections only type

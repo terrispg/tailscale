@@ -5,15 +5,15 @@ package ipnlocal
 
 import (
 	"context"
-	"crypto/tls"
 	"errors"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"io"
-	"net/http"
 	"time"
 
-	"tailscale.com/feature"
-	"tailscale.com/ipn"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 // TLSCertKeyPair is a TLS public and private key, and whether they were

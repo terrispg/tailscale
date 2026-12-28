@@ -15,9 +15,9 @@ import (
 	"net/netip"
 	"time"
 
-	"tailscale.com/metrics"
-	"tailscale.com/net/pktinfo"
-	"tailscale.com/net/stun"
+	"github.com/metacubex/tailscale/metrics"
+	"github.com/metacubex/tailscale/net/pktinfo"
+	"github.com/metacubex/tailscale/net/stun"
 )
 
 var (

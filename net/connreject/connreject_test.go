@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/types/ipproto"
+	"github.com/metacubex/tailscale/types/ipproto"
 )
 
 func outEvent(src, dst string, reason Reason, t time.Time) Event {

@@ -25,20 +25,20 @@ package main
 import (
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httputil"
 	"io"
 	"log"
 	"mime"
 	"net"
-	"net/http"
-	"net/http/httputil"
 	"net/url"
 	"os"
 	"strconv"
 	"strings"
 	"unicode/utf8"
 
-	"tailscale.com/client/local"
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/client/local"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 func main() {

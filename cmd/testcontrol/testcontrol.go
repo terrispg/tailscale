@@ -7,17 +7,17 @@ package main
 import (
 	"encoding/json"
 	"flag"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"os"
 	"testing"
 
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest/integration"
+	"github.com/metacubex/tailscale/tstest/integration/testcontrol"
+	"github.com/metacubex/tailscale/types/logger"
 	"github.com/tailscale/hujson"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest/integration"
-	"tailscale.com/tstest/integration/testcontrol"
-	"tailscale.com/types/logger"
 )
 
 var (

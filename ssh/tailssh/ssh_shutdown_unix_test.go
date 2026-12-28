@@ -20,10 +20,10 @@ import (
 	"time"
 
 	"github.com/creack/pty"
+	"github.com/metacubex/tailscale/tstest"
 	gliderssh "github.com/tailscale/gliderssh"
 	"golang.org/x/crypto/ssh"
 	"golang.org/x/sys/unix"
-	"tailscale.com/tstest"
 )
 
 // TestPTYMaster checks descriptor flags, deadline support, and interruption of

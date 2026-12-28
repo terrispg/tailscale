@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/tstest/natlab/vmtest"
-	"tailscale.com/tstest/natlab/vnet"
+	"github.com/metacubex/tailscale/tstest/natlab/vmtest"
+	"github.com/metacubex/tailscale/tstest/natlab/vnet"
 )
 
 // TestSubnetRouterFreeBSDManyFlows runs the standard subnet-router topology

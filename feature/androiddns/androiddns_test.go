@@ -17,8 +17,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/net/dns/dnsmessage"
-	"tailscale.com/tstest"
 )
 
 // startFakeDaemon starts a fake dnsproxyd on a unix socket and points

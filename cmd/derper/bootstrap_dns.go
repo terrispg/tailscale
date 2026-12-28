@@ -8,17 +8,17 @@ import (
 	"encoding/json"
 	"expvar"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"strings"
 	"sync/atomic"
 	"time"
 
-	"tailscale.com/net/dnsfallback/fallbacknames"
-	"tailscale.com/syncs"
-	"tailscale.com/util/mak"
-	"tailscale.com/util/slicesx"
+	"github.com/metacubex/tailscale/net/dnsfallback/fallbacknames"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/util/mak"
+	"github.com/metacubex/tailscale/util/slicesx"
 )
 
 const refreshTimeout = time.Minute

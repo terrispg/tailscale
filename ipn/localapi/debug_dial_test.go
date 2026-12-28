@@ -6,14 +6,14 @@
 package localapi
 
 import (
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"net/url"
 	"strings"
 	"testing"
 
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 func TestServeDebugDialTypes(t *testing.T) {

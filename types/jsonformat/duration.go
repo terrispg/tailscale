@@ -6,8 +6,8 @@ package jsonformat
 import (
 	"time"
 
-	"github.com/go-json-experiment/json"
-	"github.com/go-json-experiment/json/jsontext"
+	"github.com/metacubex/jsonv2"
+	"github.com/metacubex/jsonv2/jsontext"
 )
 
 // DurationNano is a [time.Duration] that represents a duration as

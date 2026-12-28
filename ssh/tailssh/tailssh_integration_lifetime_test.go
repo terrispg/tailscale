@@ -23,10 +23,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/hostinfo"
+	"github.com/metacubex/tailscale/tailcfg"
 	"golang.org/x/crypto/ssh"
-	"tailscale.com/envknob"
-	"tailscale.com/hostinfo"
-	"tailscale.com/tailcfg"
 )
 
 // This file contains integration tests of session lifetime: what ends a

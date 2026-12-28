@@ -12,9 +12,9 @@
 package ipnlocal
 
 import (
-	"tailscale.com/feature"
-	"tailscale.com/ipn"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 const serveEnabled = false

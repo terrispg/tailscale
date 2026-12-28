@@ -23,13 +23,13 @@ import (
 	"encoding/binary"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"image"
 	"image/color"
 	"image/draw"
 	"image/png"
 	"log"
 	"net"
-	"net/http"
 	"net/netip"
 	"net/url"
 	"os"
@@ -43,15 +43,15 @@ import (
 	"time"
 	"unsafe"
 
+	"github.com/metacubex/tailscale/client/local"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/util/cloudenv"
 	"github.com/skip2/go-qrcode"
 	xdraw "golang.org/x/image/draw"
 	"golang.org/x/image/font"
 	"golang.org/x/image/font/basicfont"
 	"golang.org/x/image/math/fixed"
 	"golang.org/x/sys/unix"
-	"tailscale.com/client/local"
-	"tailscale.com/ipn"
-	"tailscale.com/util/cloudenv"
 )
 
 //go:embed tailscale.png

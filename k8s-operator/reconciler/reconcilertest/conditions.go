@@ -11,7 +11,7 @@ import (
 	apimeta "k8s.io/apimachinery/pkg/api/meta"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
 )
 
 // The condition helpers below take a []metav1.Condition rather than the owning object. Every Tailscale CRD stores its

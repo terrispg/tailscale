@@ -9,7 +9,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"tailscale.com/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
 )
 
 // A sender can win its select against closed and enqueue after Close has

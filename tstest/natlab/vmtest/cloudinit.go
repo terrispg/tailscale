@@ -17,8 +17,8 @@ import (
 
 	"github.com/creachadair/mds/shell"
 	"github.com/kdomanski/iso9660"
+	"github.com/metacubex/tailscale/tstest/natlab/vnet"
 	"golang.org/x/crypto/ssh"
-	"tailscale.com/tstest/natlab/vnet"
 )
 
 // createCloudInitISO creates a cidata seed ISO for the given cloud VM node.

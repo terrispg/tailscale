@@ -7,9 +7,9 @@ package local
 
 import (
 	"context"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/feature/favorites/pintype"
+	"github.com/metacubex/tailscale/feature/favorites/pintype"
 )
 
 // GetPins returns the current profile's locally-pinned favorites.

@@ -5,13 +5,13 @@ package cloudinfo
 
 import (
 	"context"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"net/netip"
 	"slices"
 	"testing"
 
-	"tailscale.com/util/cloudenv"
+	"github.com/metacubex/tailscale/util/cloudenv"
 )
 
 func TestCloudInfo_AWS(t *testing.T) {

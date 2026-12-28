@@ -5,12 +5,12 @@ package tsnet_test
 
 import (
 	"fmt"
+	"github.com/metacubex/http"
+	_ "github.com/metacubex/http/pprof"
 	"log"
-	"net/http"
-	_ "net/http/pprof"
 	"strings"
 
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 // This example function is in a separate file for the "net/http/pprof" import.

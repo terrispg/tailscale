@@ -7,10 +7,10 @@ package local
 
 import (
 	"context"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/client/tailscale/apitype"
-	"tailscale.com/feature/serviceclientprefs/serviceclient"
+	"github.com/metacubex/tailscale/client/tailscale/apitype"
+	"github.com/metacubex/tailscale/feature/serviceclientprefs/serviceclient"
 )
 
 // GetServiceClientPrefs returns all of the current profile's [serviceclient.Prefs].

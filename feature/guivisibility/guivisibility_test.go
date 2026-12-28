@@ -6,7 +6,7 @@ package guivisibility
 import (
 	"testing"
 
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func TestPeerHiddenInGUI(t *testing.T) {

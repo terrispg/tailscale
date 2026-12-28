@@ -5,9 +5,9 @@
 package syspolicy
 
 import (
-	"tailscale.com/feature"
+	"github.com/metacubex/tailscale/feature"
 
-	_ "tailscale.com/util/syspolicy" // for its registration side effects
+	_ "github.com/metacubex/tailscale/util/syspolicy" // for its registration side effects
 )
 
 func init() {

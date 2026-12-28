@@ -8,7 +8,7 @@ import (
 	"net"
 	"testing"
 
-	"tailscale.com/types/nettype"
+	"github.com/metacubex/tailscale/types/nettype"
 )
 
 // udpConns returns n bound UDP sockets, closed when the test ends.

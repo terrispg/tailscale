@@ -9,18 +9,18 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"net/http"
+	"github.com/metacubex/http"
 	"net/netip"
 	"runtime"
 	"testing"
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/net/memnet"
-	"tailscale.com/tailcfg"
-	testssh "tailscale.com/tempfork/sshtest/ssh"
-	"tailscale.com/tstest"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/net/memnet"
+	"github.com/metacubex/tailscale/tailcfg"
+	testssh "github.com/metacubex/tailscale/tempfork/sshtest/ssh"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 // recordingNotifyCaptureState observes a notification while control is blocked

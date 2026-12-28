@@ -6,17 +6,17 @@ package routecheck
 import (
 	"context"
 	"errors"
-	"net/http"
+	"github.com/metacubex/http"
 	"time"
 
-	jsonv2 "github.com/go-json-experiment/json"
-	jsonv1 "github.com/go-json-experiment/json/v1"
+	jsonv2 "github.com/metacubex/jsonv2"
+	jsonv1 "github.com/metacubex/jsonv2/v1"
 
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/net/routecheck"
-	"tailscale.com/util/def"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/net/routecheck"
+	"github.com/metacubex/tailscale/util/def"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // ServeRouteCheck handles the API endpoint that serves the routecheck Report.

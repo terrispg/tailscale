@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/types/dnstype"
 	dns "golang.org/x/net/dns/dnsmessage"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest"
-	"tailscale.com/types/dnstype"
 )
 
 // TestSplitDNSToTailnetResolverUDP resolves a split-DNS name over UDP from a

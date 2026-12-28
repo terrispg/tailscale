@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/net/stun"
-	"tailscale.com/util/cibuild"
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/net/stun"
+	"github.com/metacubex/tailscale/util/cibuild"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 // TestReplySourceAddr verifies that a response is sent from the address

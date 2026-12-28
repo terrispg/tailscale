@@ -8,9 +8,9 @@ package tailscale
 import (
 	"context"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // TailnetDeleteRequest handles sending a DELETE request for a tailnet to control.

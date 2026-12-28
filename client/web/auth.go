@@ -9,16 +9,16 @@ import (
 	"encoding/base64"
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"net/url"
 	"slices"
 	"strings"
 	"time"
 
-	"tailscale.com/client/tailscale/apitype"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/peercap"
+	"github.com/metacubex/tailscale/client/tailscale/apitype"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/peercap"
 )
 
 const (

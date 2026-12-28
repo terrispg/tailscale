@@ -11,10 +11,10 @@ import (
 	"strings"
 	"sync"
 
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/net/routelimits"
+	"github.com/metacubex/tailscale/util/clientmetric"
 	"go4.org/netipx"
-	"tailscale.com/envknob"
-	"tailscale.com/net/routelimits"
-	"tailscale.com/util/clientmetric"
 )
 
 // viaAdditionsEnv is the name of an environment variable that can be set to

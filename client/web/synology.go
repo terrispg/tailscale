@@ -9,11 +9,11 @@ package web
 import (
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"os/exec"
 	"strings"
 
-	"tailscale.com/util/groupmember"
+	"github.com/metacubex/tailscale/util/groupmember"
 )
 
 // authorizeSynology authenticates the logged-in Synology user and verifies

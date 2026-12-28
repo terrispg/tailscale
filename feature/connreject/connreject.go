@@ -15,17 +15,17 @@ package connreject
 
 import (
 	"encoding/json"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/feature"
-	"tailscale.com/ipn/ipnext"
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/net/connreject"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/logger"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/ipn/ipnext"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/net/connreject"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/logger"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 // featureName is the feature tag used for feature.Register and the

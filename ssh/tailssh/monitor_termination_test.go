@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/sys/unix"
-	"tailscale.com/tstest"
 )
 
 func TestMonitorTerminationRPCFailureFailsClosed(t *testing.T) {

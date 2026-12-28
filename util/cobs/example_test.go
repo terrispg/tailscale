@@ -7,7 +7,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"tailscale.com/util/must"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func Example() {

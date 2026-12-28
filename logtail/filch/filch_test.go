@@ -19,9 +19,9 @@ import (
 	"testing"
 	"time"
 
-	jsonv2 "github.com/go-json-experiment/json"
-	"tailscale.com/tstest"
-	"tailscale.com/util/must"
+	jsonv2 "github.com/metacubex/jsonv2"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/util/must"
 )
 
 func init() { alwaysStatForTests = true }

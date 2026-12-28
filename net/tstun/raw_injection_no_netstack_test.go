@@ -10,8 +10,8 @@ import (
 	"net/netip"
 	"testing"
 
-	"github.com/tailscale/wireguard-go/tun"
-	"tailscale.com/net/packet"
+	"github.com/metacubex/tailscale-wireguard-go/tun"
+	"github.com/metacubex/tailscale/net/packet"
 )
 
 func TestRawInjectionWithoutNetstack(t *testing.T) {

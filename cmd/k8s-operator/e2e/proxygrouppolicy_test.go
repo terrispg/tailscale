@@ -12,7 +12,7 @@ import (
 	networkingv1 "k8s.io/api/networking/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
 )
 
 // See [TestMain] for test requirements.

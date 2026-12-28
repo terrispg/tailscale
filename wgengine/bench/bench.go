@@ -7,18 +7,18 @@ package main
 
 import (
 	"bufio"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/pprof"
 	"io"
 	"log"
 	"net"
-	"net/http"
-	"net/http/pprof"
 	"net/netip"
 	"os"
 	"strconv"
 	"sync"
 	"time"
 
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 const PayloadSize = 1000

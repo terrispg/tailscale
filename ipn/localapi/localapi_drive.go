@@ -8,13 +8,13 @@ package localapi
 import (
 	"encoding/json"
 	"errors"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"os"
 	"path"
 
-	"tailscale.com/drive"
-	"tailscale.com/util/httpm"
+	"github.com/metacubex/tailscale/drive"
+	"github.com/metacubex/tailscale/util/httpm"
 )
 
 func init() {

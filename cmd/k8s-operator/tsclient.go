@@ -10,10 +10,10 @@ import (
 	"net/url"
 	"os"
 
+	"github.com/metacubex/tailscale/client/tailscale/v2"
 	"go.uber.org/zap"
-	"tailscale.com/client/tailscale/v2"
 
-	"tailscale.com/ipn"
+	"github.com/metacubex/tailscale/ipn"
 )
 
 const (

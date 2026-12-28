@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 func TestCertStatus(t *testing.T) {

@@ -7,14 +7,14 @@ import (
 	"bufio"
 	"bytes"
 	"context"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"strings"
 	"testing"
 
-	"tailscale.com/derp/derpserver"
-	"tailscale.com/tstest/deptest"
+	"github.com/metacubex/tailscale/derp/derpserver"
+	"github.com/metacubex/tailscale/tstest/deptest"
 )
 
 func TestProdAutocertHostPolicy(t *testing.T) {

@@ -8,7 +8,7 @@ import (
 	"crypto/rand"
 	"testing"
 
-	"tailscale.com/types/tkatype"
+	"github.com/metacubex/tailscale/types/tkatype"
 )
 
 // fuzzNKS builds a rotation chain of the given depth, with a direct signature

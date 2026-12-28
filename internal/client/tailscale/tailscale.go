@@ -9,10 +9,10 @@ package tailscale
 
 import (
 	"errors"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 
-	tsclient "tailscale.com/client/tailscale"
+	tsclient "github.com/metacubex/tailscale/client/tailscale"
 )
 
 // maxSize is the maximum read size (10MB) of responses from the server.

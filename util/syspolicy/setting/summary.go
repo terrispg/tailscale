@@ -4,9 +4,9 @@
 package setting
 
 import (
-	jsonv2 "github.com/go-json-experiment/json"
-	"github.com/go-json-experiment/json/jsontext"
-	"tailscale.com/types/opt"
+	jsonv2 "github.com/metacubex/jsonv2"
+	"github.com/metacubex/jsonv2/jsontext"
+	"github.com/metacubex/tailscale/types/opt"
 )
 
 // Summary is an immutable [PolicyScope] and [Origin].

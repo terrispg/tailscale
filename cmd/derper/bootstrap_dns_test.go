@@ -6,15 +6,15 @@ package main
 import (
 	"bytes"
 	"encoding/json"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"net/url"
 	"reflect"
 	"testing"
 
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 func BenchmarkHandleBootstrapDNS(b *testing.B) {

@@ -7,7 +7,7 @@ package ipnlocal
 
 import (
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"runtime"
 	"runtime/pprof"
 	"strconv"

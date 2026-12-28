@@ -18,9 +18,9 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/tstest"
-	"tailscale.com/tsweb/varz"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/tsweb/varz"
+	"github.com/metacubex/tailscale/types/key"
 
 	"golang.org/x/sys/unix"
 )

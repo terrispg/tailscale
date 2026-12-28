@@ -10,9 +10,9 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/client/tailscale/apitype"
+	"github.com/metacubex/tailscale/client/tailscale/apitype"
 )
 
 // DNSNameServers is returned when retrieving the list of nameservers.

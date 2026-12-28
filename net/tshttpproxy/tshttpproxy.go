@@ -9,9 +9,9 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"net/url"
 	"os"
 	"runtime"
@@ -19,8 +19,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/metacubex/tailscale/util/mak"
 	"golang.org/x/net/http/httpproxy"
-	"tailscale.com/util/mak"
 )
 
 // InvalidateCache invalidates the package-level cache for ProxyFromEnvironment.

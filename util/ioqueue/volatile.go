@@ -8,7 +8,7 @@ import (
 	"math/bits"
 	"sync"
 
-	"tailscale.com/types/bools"
+	"github.com/metacubex/tailscale/types/bools"
 )
 
 // Statically verify that VolatileBuffer implements Buffer.

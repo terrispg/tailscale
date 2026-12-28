@@ -9,7 +9,7 @@ import (
 	"net"
 	"testing"
 
-	"tailscale.com/net/netmon"
+	"github.com/metacubex/tailscale/net/netmon"
 )
 
 func TestFallbackInterfacesNotAndroid(t *testing.T) {

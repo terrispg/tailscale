@@ -7,18 +7,18 @@ package local
 
 import (
 	"context"
-	"crypto/tls"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
+	"github.com/metacubex/tls"
 	"net/url"
 	"strconv"
 	"strings"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
 	"go4.org/mem"
-	"tailscale.com/tailcfg"
 )
 
 // rateLimitedError is returned from cert-fetching methods when the

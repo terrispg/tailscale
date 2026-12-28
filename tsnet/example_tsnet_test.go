@@ -6,14 +6,14 @@ package tsnet_test
 import (
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httputil"
 	"log"
-	"net/http"
-	"net/http/httputil"
 	"net/url"
 	"os"
 	"path/filepath"
 
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 // ExampleServer shows you how to construct a ready-to-use tsnet instance.

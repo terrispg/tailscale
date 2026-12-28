@@ -17,11 +17,11 @@ import (
 	"time"
 
 	"github.com/mdlayher/socket"
+	"github.com/metacubex/tailscale/net/stun"
 	"golang.org/x/net/icmp"
 	"golang.org/x/net/ipv4"
 	"golang.org/x/net/ipv6"
 	"golang.org/x/sys/unix"
-	"tailscale.com/net/stun"
 )
 
 const (

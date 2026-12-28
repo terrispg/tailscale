@@ -7,15 +7,15 @@ import (
 	"bufio"
 	"context"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
 	"net"
-	"net/http"
 	"runtime/debug"
 	"strings"
 	"time"
 
-	"tailscale.com/derp"
-	"tailscale.com/net/netutil"
+	"github.com/metacubex/tailscale/derp"
+	"github.com/metacubex/tailscale/net/netutil"
 )
 
 // Handler returns an http.Handler to be mounted at /derp, serving s.

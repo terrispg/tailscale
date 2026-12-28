@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
 	gliderssh "github.com/tailscale/gliderssh"
 	gossh "golang.org/x/crypto/ssh"
-	"tailscale.com/tailcfg"
 )
 
 // fwdCleanupContext reports when the listener removes its cancellation callback.

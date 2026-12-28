@@ -6,8 +6,8 @@
 package magicsock
 
 import (
-	"tailscale.com/tstime/mono"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/tstime/mono"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 func (*endpoint) reportExitNodeHeartbeatStateLocked()      {}

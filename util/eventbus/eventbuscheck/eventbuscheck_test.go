@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/version"
+	"github.com/metacubex/tailscale/version"
 )
 
 // skipIfRace skips the test in race builds, where concurrent type-checking in

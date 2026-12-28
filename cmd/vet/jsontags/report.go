@@ -11,8 +11,8 @@ import (
 
 	_ "embed"
 
+	"github.com/metacubex/tailscale/util/set"
 	"golang.org/x/tools/go/analysis"
-	"tailscale.com/util/set"
 )
 
 var jsontagsAllowlist map[ReportKind]set.Set[string]

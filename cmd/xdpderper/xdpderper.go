@@ -6,21 +6,21 @@ package main
 
 import (
 	"flag"
+	"github.com/metacubex/http"
 	"io"
 	"log"
-	"net/http"
 	"os"
 	"os/signal"
 	"strings"
 	"syscall"
 
+	"github.com/metacubex/tailscale/derp/xdp"
+	"github.com/metacubex/tailscale/net/netutil"
+	"github.com/metacubex/tailscale/tsweb"
 	"github.com/prometheus/client_golang/prometheus"
-	"tailscale.com/derp/xdp"
-	"tailscale.com/net/netutil"
-	"tailscale.com/tsweb"
 
 	// Support for prometheus varz in tsweb
-	_ "tailscale.com/tsweb/promvarz"
+	_ "github.com/metacubex/tailscale/tsweb/promvarz"
 )
 
 var (

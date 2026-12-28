@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 func TestTruncateWithHash(t *testing.T) {

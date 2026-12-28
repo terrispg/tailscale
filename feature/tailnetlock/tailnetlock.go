@@ -8,13 +8,13 @@ package tailnetlock
 import (
 	jsonv1 "encoding/json"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"strconv"
 
-	"tailscale.com/feature"
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/feature/tailnetlock/tslockjsonv1"
-	"tailscale.com/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/feature/tailnetlock/tslockjsonv1"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
 )
 
 func init() {

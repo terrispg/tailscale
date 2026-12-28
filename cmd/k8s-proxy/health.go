@@ -9,11 +9,11 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 
-	"tailscale.com/ipn/ipnstate"
-	healthz "tailscale.com/kube/health"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	healthz "github.com/metacubex/tailscale/kube/health"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // healthLocalClient is the subset of [local.Client] used by the health checks.

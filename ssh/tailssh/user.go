@@ -9,7 +9,7 @@ import (
 	"os/user"
 	"strconv"
 
-	"tailscale.com/util/osuser"
+	"github.com/metacubex/tailscale/util/osuser"
 )
 
 // userMeta is a wrapper around *user.User with extra fields.

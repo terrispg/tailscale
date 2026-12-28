@@ -21,10 +21,10 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/envknob"
+	"github.com/metacubex/tailscale/tstest"
 	"github.com/pkg/sftp"
 	"golang.org/x/crypto/ssh"
-	"tailscale.com/envknob"
-	"tailscale.com/tstest"
 )
 
 // This file contains integration tests of per-session behavior: pty

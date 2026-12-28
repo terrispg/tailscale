@@ -18,10 +18,10 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/metacubex/tailscale/clientupdate"
+	"github.com/metacubex/tailscale/gokrazy/mkfs"
+	"github.com/metacubex/tailscale/util/prompt"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/clientupdate"
-	"tailscale.com/gokrazy/mkfs"
-	"tailscale.com/util/prompt"
 )
 
 var pveApplianceArgs struct {

@@ -8,8 +8,8 @@ package tailssh
 import (
 	"bufio"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"net/netip"
 	"strconv"
 	"strings"
@@ -17,11 +17,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest"
 	gliderssh "github.com/tailscale/gliderssh"
 	gossh "golang.org/x/crypto/ssh"
 	"golang.org/x/sys/unix"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest"
 )
 
 // TestSessionMonitorMandatedTerminationThenDisconnect checks that duration

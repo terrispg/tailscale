@@ -8,16 +8,16 @@ package tshttpproxy
 import (
 	"bytes"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/url"
 	"os"
 	"strings"
 	"sync"
 	"time"
 
-	"tailscale.com/util/lineiter"
+	"github.com/metacubex/tailscale/util/lineiter"
 )
 
 // These vars are overridden for tests.

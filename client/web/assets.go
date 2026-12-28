@@ -5,19 +5,19 @@ package web
 
 import (
 	"errors"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httputil"
 	"io/fs"
 	"log"
-	"net/http"
-	"net/http/httputil"
 	"net/url"
 	"os"
 	"os/exec"
 	"path/filepath"
 	"strings"
 
+	"github.com/metacubex/tailscale/tsweb/compserve"
+	"github.com/metacubex/tailscale/tsweb/vcstime"
 	prebuilt "github.com/tailscale/web-client-prebuilt"
-	"tailscale.com/tsweb/compserve"
-	"tailscale.com/tsweb/vcstime"
 )
 
 func assetsHandler(devMode bool) (_ http.Handler, cleanup func()) {

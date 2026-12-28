@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/metacubex/tailscale/tailcfg"
 	gliderssh "github.com/tailscale/gliderssh"
-	"tailscale.com/tailcfg"
 )
 
 var errNoDeadline = errors.New("tailssh.Session: deadlines not supported")

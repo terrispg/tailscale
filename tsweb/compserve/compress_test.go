@@ -7,16 +7,16 @@ import (
 	"bufio"
 	"bytes"
 	"errors"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"strings"
 	"testing"
 	"testing/fstest"
 	"time"
 
-	"tailscale.com/util/zstdframe"
+	"github.com/metacubex/tailscale/util/zstdframe"
 )
 
 var timeZero time.Time

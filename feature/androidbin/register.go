@@ -6,8 +6,8 @@
 package androidbin
 
 import (
-	"tailscale.com/feature"
-	"tailscale.com/net/netmon"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/netmon"
 )
 
 // Android apps may register a Java-backed interface getter. This fallback

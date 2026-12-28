@@ -16,9 +16,9 @@ import (
 	gcmp "github.com/google/go-cmp/cmp"
 	"golang.org/x/tools/go/packages"
 
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 func TestKnobContainsNodeCapDocComment(t *testing.T) {

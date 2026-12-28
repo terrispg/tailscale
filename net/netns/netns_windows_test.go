@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/metacubex/tailscale/net/netmon"
+	"github.com/metacubex/tailscale/tsconst"
 	"golang.org/x/sys/windows"
 	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
-	"tailscale.com/net/netmon"
-	"tailscale.com/tsconst"
 )
 
 func TestGetInterfaceIndex(t *testing.T) {

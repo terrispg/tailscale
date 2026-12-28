@@ -8,8 +8,8 @@ package tailssh
 import (
 	"context"
 	"errors"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"strings"
 	"testing"
 	"testing/synctest"

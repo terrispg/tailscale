@@ -13,9 +13,9 @@ import (
 	"runtime"
 	"strings"
 
+	"github.com/metacubex/tailscale/hostinfo"
+	"github.com/metacubex/tailscale/version/distro"
 	"github.com/peterbourgon/ff/v3/ffcli"
-	"tailscale.com/hostinfo"
-	"tailscale.com/version/distro"
 )
 
 // configureHostCmd is the "tailscale configure-host" command which was once

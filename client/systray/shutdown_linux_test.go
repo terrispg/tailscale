@@ -12,7 +12,7 @@ import (
 	"time"
 
 	dbus "github.com/godbus/dbus/v5"
-	"tailscale.com/client/local"
+	"github.com/metacubex/tailscale/client/local"
 )
 
 func TestShutdownProcess(t *testing.T) {

@@ -9,14 +9,14 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 
-	"tailscale.com/ipn"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/kube/certs"
-	healthz "tailscale.com/kube/health"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/kube/certs"
+	healthz "github.com/metacubex/tailscale/kube/health"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 // Names of the checks served at /livez and /readyz.

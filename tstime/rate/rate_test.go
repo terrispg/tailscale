@@ -17,7 +17,7 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/tstime/mono"
+	"github.com/metacubex/tailscale/tstime/mono"
 )
 
 func closeEnough(a, b Limit) bool {

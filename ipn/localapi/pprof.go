@@ -9,8 +9,8 @@
 package localapi
 
 import (
-	"net/http"
-	"net/http/pprof"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/pprof"
 )
 
 func init() {

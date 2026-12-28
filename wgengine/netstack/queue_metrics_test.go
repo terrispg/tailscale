@@ -6,16 +6,16 @@ package netstack
 import (
 	"bytes"
 	"fmt"
-	"net/http/httptest"
+	"github.com/metacubex/http/httptest"
 	"strings"
 	"sync/atomic"
 	"testing"
 
-	"gvisor.dev/gvisor/pkg/tcpip"
-	"gvisor.dev/gvisor/pkg/tcpip/stack"
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/util/clientmetric"
-	"tailscale.com/util/usermetric"
+	"github.com/metacubex/gvisor/pkg/tcpip"
+	"github.com/metacubex/gvisor/pkg/tcpip/stack"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/util/clientmetric"
+	"github.com/metacubex/tailscale/util/usermetric"
 )
 
 func TestOutboundQueueFullMetrics(t *testing.T) {

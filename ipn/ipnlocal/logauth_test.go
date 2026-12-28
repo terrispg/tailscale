@@ -11,12 +11,12 @@ import (
 	"slices"
 	"testing"
 
-	"tailscale.com/feature/buildfeatures"
-	"tailscale.com/logtail"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/netmap"
-	"tailscale.com/util/set"
+	"github.com/metacubex/tailscale/feature/buildfeatures"
+	"github.com/metacubex/tailscale/logtail"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/netmap"
+	"github.com/metacubex/tailscale/util/set"
 )
 
 func TestLogAuthCachePutAndToken(t *testing.T) {

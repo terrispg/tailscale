@@ -42,10 +42,10 @@ package main
 import (
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 
-	"tailscale.com/tsnet"
+	"github.com/metacubex/tailscale/tsnet"
 )
 
 var (

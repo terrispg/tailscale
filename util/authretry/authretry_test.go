@@ -7,13 +7,13 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"net/http"
+	"github.com/metacubex/http"
 	"sync/atomic"
 	"testing"
 	"time"
 
-	"golang.org/x/oauth2"
-	tsclient "tailscale.com/client/tailscale"
+	tsclient "github.com/metacubex/tailscale/client/tailscale"
+	"github.com/metacubex/tailscale/tempfork/oauth2"
 )
 
 func TestIsRetriable(t *testing.T) {

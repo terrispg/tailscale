@@ -6,7 +6,7 @@ package packet
 import (
 	"testing"
 
-	"tailscale.com/types/ipproto"
+	"github.com/metacubex/tailscale/types/ipproto"
 )
 
 func FuzzParsedDecode(f *testing.F) {

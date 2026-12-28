@@ -14,10 +14,10 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"math/big"
-	"net/http"
-	"net/http/httptest"
 	"slices"
 	"strings"
 	"sync"
@@ -25,10 +25,10 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/ipn/store/mem"
-	xacme "tailscale.com/tempfork/acme"
-	"tailscale.com/tstest/acmetest"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/ipn/store/mem"
+	xacme "github.com/metacubex/tailscale/tempfork/acme"
+	"github.com/metacubex/tailscale/tstest/acmetest"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 func newTestACMEClient(t *testing.T, s *acmetest.Server) *xacme.Client {

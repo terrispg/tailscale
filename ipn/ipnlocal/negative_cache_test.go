@@ -8,13 +8,13 @@ import (
 	"runtime"
 	"testing"
 
-	"tailscale.com/internal/dnstest"
-	"tailscale.com/net/dns/resolver"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tailcfg/nodecap"
-	"tailscale.com/types/key"
-	"tailscale.com/types/netmap"
-	"tailscale.com/util/dnsname"
+	"github.com/metacubex/tailscale/internal/dnstest"
+	"github.com/metacubex/tailscale/net/dns/resolver"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tailcfg/nodecap"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/types/netmap"
+	"github.com/metacubex/tailscale/util/dnsname"
 )
 
 // TestNegativeCachePeerUpdates checks that matching peer arrivals and subdomain

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/version"
+	"github.com/metacubex/tailscale/version"
 )
 
 var (

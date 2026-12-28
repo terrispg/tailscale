@@ -10,7 +10,7 @@ import (
 	"os"
 	"os/exec"
 
-	"tailscale.com/cmd/tailscale/tsdnsjsonv0"
+	"github.com/metacubex/tailscale/cmd/tailscale/tsdnsjsonv0"
 )
 
 func ExampleQueryResponse() {

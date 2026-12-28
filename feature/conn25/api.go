@@ -6,18 +6,18 @@ package conn25
 import (
 	"cmp"
 	"encoding/json"
+	"github.com/metacubex/http"
 	"maps"
-	"net/http"
 	"net/netip"
 	"slices"
 	"strings"
 
-	"tailscale.com/ipn/ipnlocal"
-	"tailscale.com/ipn/localapi"
-	"tailscale.com/types/appctype"
-	"tailscale.com/util/dnsname"
-	"tailscale.com/util/httpm"
-	"tailscale.com/util/mak"
+	"github.com/metacubex/tailscale/ipn/ipnlocal"
+	"github.com/metacubex/tailscale/ipn/localapi"
+	"github.com/metacubex/tailscale/types/appctype"
+	"github.com/metacubex/tailscale/util/dnsname"
+	"github.com/metacubex/tailscale/util/httpm"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 // serveLocalAPIStateGet serves the localapi endpoint /conn25/state.

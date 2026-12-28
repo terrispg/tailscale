@@ -7,8 +7,8 @@ import (
 	"context"
 	"fmt"
 
-	"tailscale.com/ipn"
-	"tailscale.com/tailcfg"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/tailcfg"
 )
 
 type FakeLocalClient struct {

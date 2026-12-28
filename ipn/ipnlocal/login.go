@@ -6,8 +6,8 @@ package ipnlocal
 import (
 	"context"
 
-	"tailscale.com/ipn"
-	"tailscale.com/ipn/ipnauth"
+	"github.com/metacubex/tailscale/ipn"
+	"github.com/metacubex/tailscale/ipn/ipnauth"
 )
 
 // beginLoginOpts describes the optional configuration for an interactive login.

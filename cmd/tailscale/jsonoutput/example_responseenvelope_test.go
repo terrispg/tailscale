@@ -7,7 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"tailscale.com/cmd/tailscale/jsonoutput"
+	"github.com/metacubex/tailscale/cmd/tailscale/jsonoutput"
 )
 
 type Hello struct {

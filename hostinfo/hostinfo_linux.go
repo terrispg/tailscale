@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
+	"github.com/metacubex/tailscale/util/lineiter"
+	"github.com/metacubex/tailscale/version/distro"
 	"golang.org/x/sys/unix"
-	"tailscale.com/util/lineiter"
-	"tailscale.com/version/distro"
 )
 
 func init() {

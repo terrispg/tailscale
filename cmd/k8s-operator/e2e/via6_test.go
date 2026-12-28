@@ -6,8 +6,8 @@ package e2e
 import (
 	"bufio"
 	"fmt"
+	"github.com/metacubex/http"
 	"net"
-	"net/http"
 	"net/netip"
 	"testing"
 	"time"
@@ -15,11 +15,11 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 
-	"tailscale.com/ipn"
-	kube "tailscale.com/k8s-operator"
-	tsapi "tailscale.com/k8s-operator/apis/v1alpha1"
-	"tailscale.com/net/tsaddr"
-	"tailscale.com/tstest"
+	"github.com/metacubex/tailscale/ipn"
+	kube "github.com/metacubex/tailscale/k8s-operator"
+	tsapi "github.com/metacubex/tailscale/k8s-operator/apis/v1alpha1"
+	"github.com/metacubex/tailscale/net/tsaddr"
+	"github.com/metacubex/tailscale/tstest"
 )
 
 const via6SiteID = 7

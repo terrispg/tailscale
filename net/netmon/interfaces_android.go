@@ -8,11 +8,11 @@ import (
 	"net/netip"
 	"sync/atomic"
 
+	"github.com/metacubex/tailscale/net/netaddr"
+	"github.com/metacubex/tailscale/syncs"
+	"github.com/metacubex/tailscale/util/lineiter"
 	"go4.org/mem"
 	"golang.org/x/sys/unix"
-	"tailscale.com/net/netaddr"
-	"tailscale.com/syncs"
-	"tailscale.com/util/lineiter"
 )
 
 var (

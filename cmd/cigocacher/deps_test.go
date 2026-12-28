@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"tailscale.com/tstest/deptest"
+	"github.com/metacubex/tailscale/tstest/deptest"
 )
 
 // TestDeps checks that cigocacher depends on no other tailscale.com

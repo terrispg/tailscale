@@ -10,8 +10,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstime"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstime"
 )
 
 func TestMapRoutineBackoffCanBePaused(t *testing.T) {

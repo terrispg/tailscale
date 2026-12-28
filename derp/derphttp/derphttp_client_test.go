@@ -6,13 +6,13 @@ package derphttp
 import (
 	"bytes"
 	"context"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"strings"
 	"testing"
 
-	"tailscale.com/net/netmon"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/net/netmon"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 func TestConnectNon101ResponseBodyBounded(t *testing.T) {

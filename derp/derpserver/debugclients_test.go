@@ -6,8 +6,8 @@ package derpserver
 import (
 	"encoding/json"
 	"fmt"
-	"net/http"
-	"net/http/httptest"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"net/netip"
 	"regexp"
 	"slices"
@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/derp"
-	"tailscale.com/types/key"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/derp"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 // addDebugTestClient registers a fake connected client with s.

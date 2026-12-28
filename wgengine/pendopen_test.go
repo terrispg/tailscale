@@ -9,10 +9,10 @@ import (
 	"net/netip"
 	"testing"
 
-	"tailscale.com/net/connreject"
-	"tailscale.com/net/packet"
-	"tailscale.com/types/ipproto"
-	"tailscale.com/wgengine/filter"
+	"github.com/metacubex/tailscale/net/connreject"
+	"github.com/metacubex/tailscale/net/packet"
+	"github.com/metacubex/tailscale/types/ipproto"
+	"github.com/metacubex/tailscale/wgengine/filter"
 )
 
 // TestInboundTSMPRecordsRejection asserts that a parsed inbound TSMP reject

@@ -8,22 +8,22 @@ import (
 	"context"
 	"flag"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"os"
 	"path"
 	"path/filepath"
 	"sort"
 	"time"
 
+	"github.com/metacubex/tailscale/prober"
+	"github.com/metacubex/tailscale/tsweb"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/version"
 	"github.com/tailscale/setec/client/setec"
-	"tailscale.com/prober"
-	"tailscale.com/tsweb"
-	"tailscale.com/types/key"
-	"tailscale.com/version"
 
 	// Support for prometheus varz in tsweb
-	_ "tailscale.com/tsweb/promvarz"
+	_ "github.com/metacubex/tailscale/tsweb/promvarz"
 )
 
 const meshKeyEnvVar = "TAILSCALE_DERPER_MESH_KEY"

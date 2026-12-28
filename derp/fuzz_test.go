@@ -9,8 +9,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"tailscale.com/types/key"
-	"tailscale.com/types/logger"
+	"github.com/metacubex/tailscale/types/key"
+	"github.com/metacubex/tailscale/types/logger"
 )
 
 func FuzzReadFrameHeader(f *testing.F) {

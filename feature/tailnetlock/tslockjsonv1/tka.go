@@ -9,9 +9,9 @@ import (
 	"encoding/base64"
 	"fmt"
 
-	"tailscale.com/cmd/tailscale/tslockjsonv1"
-	"tailscale.com/ipn/ipnstate"
-	"tailscale.com/tka"
+	"github.com/metacubex/tailscale/cmd/tailscale/tslockjsonv1"
+	"github.com/metacubex/tailscale/ipn/ipnstate"
+	"github.com/metacubex/tailscale/tka"
 )
 
 // ipnTKAKey converts an [ipnstate.TKAKey] to the JSON output returned by the CLI,

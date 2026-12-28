@@ -11,14 +11,14 @@ import (
 	"testing"
 	"time"
 
-	"tailscale.com/cmd/tailscale/tsdnsjsonv0"
-	"tailscale.com/health"
-	"tailscale.com/net/dns"
-	"tailscale.com/tailcfg"
-	"tailscale.com/tstest"
-	"tailscale.com/tstest/natlab/vmtest"
-	"tailscale.com/tstest/natlab/vnet"
-	"tailscale.com/types/dnstype"
+	"github.com/metacubex/tailscale/cmd/tailscale/tsdnsjsonv0"
+	"github.com/metacubex/tailscale/health"
+	"github.com/metacubex/tailscale/net/dns"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/tstest"
+	"github.com/metacubex/tailscale/tstest/natlab/vmtest"
+	"github.com/metacubex/tailscale/tstest/natlab/vnet"
+	"github.com/metacubex/tailscale/types/dnstype"
 )
 
 // The openresolv tests use a routed domain that is answered locally from an

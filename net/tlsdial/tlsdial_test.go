@@ -4,9 +4,9 @@
 package tlsdial
 
 import (
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -14,9 +14,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"tailscale.com/health"
-	"tailscale.com/net/bakedroots"
-	"tailscale.com/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/health"
+	"github.com/metacubex/tailscale/net/bakedroots"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
 )
 
 func TestFallbackRootWorks(t *testing.T) {

@@ -6,17 +6,17 @@ package derphttp
 import (
 	"bufio"
 	"context"
+	"github.com/metacubex/http"
 	"io"
 	"net"
-	"net/http"
 	"net/url"
 	"strings"
 	"testing"
 	"time"
 
-	"tailscale.com/net/netmon"
-	"tailscale.com/tailcfg"
-	"tailscale.com/types/key"
+	"github.com/metacubex/tailscale/net/netmon"
+	"github.com/metacubex/tailscale/tailcfg"
+	"github.com/metacubex/tailscale/types/key"
 )
 
 // TestDialNodeUsingProxyHostname checks which control-supplied DERP hostnames

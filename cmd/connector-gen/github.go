@@ -6,8 +6,8 @@ package main
 import (
 	"encoding/json"
 	"fmt"
+	"github.com/metacubex/http"
 	"log"
-	"net/http"
 	"net/netip"
 	"slices"
 	"strings"

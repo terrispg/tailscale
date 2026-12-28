@@ -13,12 +13,12 @@ import (
 	"testing"
 
 	"github.com/cilium/ebpf"
+	"github.com/metacubex/gvisor/pkg/tcpip"
+	"github.com/metacubex/gvisor/pkg/tcpip/checksum"
+	"github.com/metacubex/gvisor/pkg/tcpip/header"
+	"github.com/metacubex/tailscale/net/stun"
+	"github.com/metacubex/tailscale/tstest"
 	"golang.org/x/sys/unix"
-	"gvisor.dev/gvisor/pkg/tcpip"
-	"gvisor.dev/gvisor/pkg/tcpip/checksum"
-	"gvisor.dev/gvisor/pkg/tcpip/header"
-	"tailscale.com/net/stun"
-	"tailscale.com/tstest"
 )
 
 type xdpAction uint32

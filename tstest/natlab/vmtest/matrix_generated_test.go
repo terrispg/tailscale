@@ -7,7 +7,7 @@ package vmtest_test
 import (
 	"testing"
 
-	"tailscale.com/tstest/natlab/vmtest"
+	"github.com/metacubex/tailscale/tstest/natlab/vmtest"
 )
 
 var testMatrix = []struct {

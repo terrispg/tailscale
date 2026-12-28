@@ -1,8 +1,10 @@
-module tailscale.com
+module github.com/metacubex/tailscale
 
 go 1.27.4
 
 require (
+	github.com/metacubex/http v0.1.8
+	github.com/metacubex/tls v0.1.9
 	filippo.io/mkcert v1.4.4
 	fyne.io/systray v1.12.2
 	github.com/AlekSi/pointer v1.2.0
@@ -48,9 +50,9 @@ require (
 	github.com/frankban/quicktest v1.14.6
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/fxamacker/cbor/v2 v2.9.3
-	github.com/gaissmai/bart v0.29.0
+	github.com/metacubex/bart v0.29.0
 	github.com/go-jose/go-jose/v4 v4.1.4
-	github.com/go-json-experiment/json v0.0.0-20260820222146-c27c302e5fc3
+	github.com/metacubex/jsonv2 v0.0.0-20260721082349-16b4998c8f89
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-ole/go-ole v1.3.0
 	github.com/go4org/hashtriemap v0.0.0-20260925222741-44e5305f85d9
@@ -125,7 +127,7 @@ require (
 	github.com/tailscale/ts-gokrazy v0.0.0-20260630224145-b83088f2e52e
 	github.com/tailscale/web-client-prebuilt v0.0.0-20260917222731-e0ed2d0d0fea
 	github.com/tailscale/wf v0.0.0-20240214030419-6fbb0a674ee6
-	github.com/tailscale/wireguard-go v0.0.0-20261204003109-5d2f71d36889
+	github.com/metacubex/tailscale-wireguard-go v0.0.0-20260725073821-e61ab99cede2
 	github.com/tailscale/xnet v0.0.0-20240729143630-8497ac4dab2e
 	github.com/tc-hib/winres v0.3.1
 	github.com/tcnksm/go-httpstat v0.2.0
@@ -152,7 +154,7 @@ require (
 	golang.zx2c4.com/wireguard v0.0.0-20260522210424-ecfc5a8d5446
 	golang.zx2c4.com/wireguard/windows v1.0.1
 	gopkg.in/yaml.v3 v3.0.1
-	gvisor.dev/gvisor v0.0.0-20261117040555-0303b2605d5e
+	github.com/metacubex/gvisor v0.0.0-20260922041103-e2cbcd6e7400
 	helm.sh/helm/v3 v3.21.4
 	honnef.co/go/tools v0.8.1
 	k8s.io/api v0.37.0

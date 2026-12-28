@@ -6,8 +6,8 @@ package main
 import (
 	"bytes"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
-	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"

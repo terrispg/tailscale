@@ -8,13 +8,13 @@ import (
 	"runtime"
 	"testing"
 
-	"tailscale.com/health"
-	"tailscale.com/internal/dnstest"
-	"tailscale.com/net/dns/resolver"
-	"tailscale.com/net/netmon"
-	"tailscale.com/net/tsdial"
-	"tailscale.com/util/dnsname"
-	"tailscale.com/util/eventbus/eventbustest"
+	"github.com/metacubex/tailscale/health"
+	"github.com/metacubex/tailscale/internal/dnstest"
+	"github.com/metacubex/tailscale/net/dns/resolver"
+	"github.com/metacubex/tailscale/net/netmon"
+	"github.com/metacubex/tailscale/net/tsdial"
+	"github.com/metacubex/tailscale/util/dnsname"
+	"github.com/metacubex/tailscale/util/eventbus/eventbustest"
 )
 
 // TestNegativeCacheFlushHook checks hook invocation, removal, and suppression

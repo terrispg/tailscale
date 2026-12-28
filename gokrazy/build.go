@@ -21,7 +21,7 @@ import (
 	"os"
 	"strings"
 
-	"tailscale.com/gokrazy/build"
+	"github.com/metacubex/tailscale/gokrazy/build"
 )
 
 var (

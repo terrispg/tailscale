@@ -8,10 +8,10 @@ package linkspeed
 import (
 	"github.com/mdlayher/genetlink"
 	"github.com/mdlayher/netlink"
-	"github.com/tailscale/wireguard-go/tun"
+	"github.com/metacubex/tailscale-wireguard-go/tun"
+	"github.com/metacubex/tailscale/feature"
+	"github.com/metacubex/tailscale/net/tstun"
 	"golang.org/x/sys/unix"
-	"tailscale.com/feature"
-	"tailscale.com/net/tstun"
 )
 
 func init() {

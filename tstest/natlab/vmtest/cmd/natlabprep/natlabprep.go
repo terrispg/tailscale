@@ -12,7 +12,7 @@ import (
 	"flag"
 	"log"
 
-	"tailscale.com/tstest/natlab/vmtest"
+	"github.com/metacubex/tailscale/tstest/natlab/vmtest"
 )
 
 var gokrazy = flag.Bool("gokrazy", false, "also build the gokrazy images (requires make and qemu-img)")

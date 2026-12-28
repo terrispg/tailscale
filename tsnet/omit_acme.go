@@ -6,9 +6,9 @@
 package tsnet
 
 import (
-	"crypto/tls"
+	"github.com/metacubex/tls"
 
-	"tailscale.com/feature"
+	"github.com/metacubex/tailscale/feature"
 )
 
 func (s *Server) getCert(hi *tls.ClientHelloInfo) (*tls.Certificate, error) {

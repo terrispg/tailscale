@@ -8,14 +8,14 @@ import (
 	"encoding/binary"
 	"encoding/xml"
 	"fmt"
+	"github.com/metacubex/http"
 	"io"
 	"maps"
 	"math/rand/v2"
-	"net/http"
 	"net/netip"
 	"time"
 
-	"tailscale.com/util/mak"
+	"github.com/metacubex/tailscale/util/mak"
 )
 
 // PxP packets

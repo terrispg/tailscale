@@ -5,14 +5,14 @@ package compositedav
 
 import (
 	"context"
+	"github.com/metacubex/http"
+	"github.com/metacubex/http/httptest"
 	"io"
 	"net"
-	"net/http"
-	"net/http/httptest"
 	"sync/atomic"
 	"testing"
 
-	"tailscale.com/drive/driveimpl/dirfs"
+	"github.com/metacubex/tailscale/drive/driveimpl/dirfs"
 )
 
 // connCounter counts the connections dialed and closed by a transport.

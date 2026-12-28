@@ -4,7 +4,7 @@
 package wgcfg
 
 import (
-	"github.com/tailscale/wireguard-go/device"
+	"github.com/metacubex/tailscale-wireguard-go/device"
 )
 
 func getMemoryOptions() []device.Option {
