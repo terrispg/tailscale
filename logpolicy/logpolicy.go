@@ -978,7 +978,7 @@ func (opts TransportOptions) New() http.RoundTripper {
 	if envknob.Bool("TS_DEBUG_FORCE_H1_LOGS") {
 		tr.TLSClientConfig = nil // DefaultTransport's was already initialized w/ h2
 		tr.ForceAttemptHTTP2 = false
-		tr.TLSNextProto = map[string]func(authority string, c *tls.Conn) http.RoundTripper{}
+		tr.TLSNextProto = map[string]func(authority string, c http.TLSConn) http.RoundTripper{}
 	}
 
 	tr.TLSClientConfig = tlsdial.ConfigWithLogf(opts.Health, tr.TLSClientConfig, opts.Logf)

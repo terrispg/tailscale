@@ -234,7 +234,7 @@ var pqOrP384CurvePreferences = []tls.CurveID{
 
 func isPQCurve(id tls.CurveID) bool {
 	switch id {
-	case tls.X25519MLKEM768, tls.SecP256r1MLKEM768, tls.SecP384r1MLKEM1024, tls.MLKEM1024:
+	case tls.X25519MLKEM768, tls.SecP256r1MLKEM768, tls.SecP384r1MLKEM1024, tls.CurveID(514): // MLKEM1024
 		return true
 	default:
 		return false
@@ -595,7 +595,7 @@ func (a *Dialer) tryURLUpgrade(ctx context.Context, u *url.URL, optAddr netip.Ad
 	}
 	// Disable HTTP2, since h2 can't do protocol switching.
 	tr.TLSClientConfig.NextProtos = []string{}
-	tr.TLSNextProto = map[string]func(string, *tls.Conn) http.RoundTripper{}
+	tr.TLSNextProto = map[string]func(string, http.TLSConn) http.RoundTripper{}
 	if a.ExtraRootCAs != nil {
 		tr.TLSClientConfig.RootCAs = a.ExtraRootCAs
 	}

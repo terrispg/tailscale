@@ -395,13 +395,6 @@ func Create(logf logger.Logf, tundev *tstun.Wrapper, e wgengine.Engine, mc *magi
 		NetworkProtocols:   []stack.NetworkProtocolFactory{ipv4.NewProtocol, ipv6.NewProtocol},
 		TransportProtocols: []stack.TransportProtocolFactory{tcp.NewProtocol, udp.NewProtocol, icmp.NewProtocol4, icmp.NewProtocol6},
 	}
-	if runtime.GOOS == "windows" {
-		// Windows monotonic clocks commonly update in 500us steps. RACK's loss
-		// detection compensates for this quantization when configured with an
-		// upper bound on the clock resolution, otherwise timestamp quantization
-		// alone can cause spurious loss declarations and retransmissions.
-		opts.ClockResolution = 500 * time.Microsecond
-	}
 	ns.ipstack = stack.New(opts)
 	// CUBIC is the default congestion control on Linux, and is more
 	// appropriate for Tailscale's high-BDP paths than reno. Netstack

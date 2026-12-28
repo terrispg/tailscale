@@ -25,9 +25,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/huin/goupnp"
-	"github.com/huin/goupnp/dcps/internetgateway2"
-	"github.com/huin/goupnp/soap"
+	"github.com/metacubex/tailscale/tempfork/goupnp"
+	"github.com/metacubex/tailscale/tempfork/goupnp/dcps/internetgateway2"
+	"github.com/metacubex/tailscale/tempfork/goupnp/soap"
 	"github.com/metacubex/tailscale/envknob"
 	"github.com/metacubex/tailscale/net/netns"
 	"github.com/metacubex/tailscale/types/logger"
@@ -237,7 +237,7 @@ func addAnyPortMapping(
 
 // getUPnPRootDevice fetches the UPnP root device given the discovery response,
 // ignoring the underlying protocol for now.
-// Adapted from https://github.com/huin/goupnp/blob/master/GUIDE.md.
+// Adapted from https://github.com/metacubex/tailscale/tempfork/goupnp/blob/master/GUIDE.md.
 //
 // The gw is the detected gateway.
 //

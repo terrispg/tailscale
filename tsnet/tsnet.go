@@ -1670,6 +1670,7 @@ func (s *Server) RegisterFallbackUDPHandler(cb FallbackUDPHandler) func() {
 		delete(s.fallbackUDPHandlers, hnd)
 	}
 }
+
 // FunnelOption is an option passed to ListenFunnel to configure the listener.
 type FunnelOption interface {
 	funnelOption()

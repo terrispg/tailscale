@@ -11,7 +11,7 @@ import (
 	"testing"
 
 	"github.com/metacubex/tailscale/internal/client/tailscale"
-	"github.com/metacubex/tailscale/util/go120/slices"
+	"slices"
 )
 
 func TestResolveAuthKey(t *testing.T) {

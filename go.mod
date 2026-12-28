@@ -3,8 +3,6 @@ module github.com/metacubex/tailscale
 go 1.27.4
 
 require (
-	github.com/metacubex/http v0.1.8
-	github.com/metacubex/tls v0.1.9
 	filippo.io/mkcert v1.4.4
 	fyne.io/systray v1.12.2
 	github.com/AlekSi/pointer v1.2.0
@@ -50,9 +48,7 @@ require (
 	github.com/frankban/quicktest v1.14.6
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/fxamacker/cbor/v2 v2.9.3
-	github.com/metacubex/bart v0.29.0
 	github.com/go-jose/go-jose/v4 v4.1.4
-	github.com/metacubex/jsonv2 v0.0.0-20260721082349-16b4998c8f89
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-ole/go-ole v1.3.0
 	github.com/go4org/hashtriemap v0.0.0-20260925222741-44e5305f85d9
@@ -95,6 +91,12 @@ require (
 	github.com/mdlayher/netlink v1.11.2
 	github.com/mdlayher/sdnotify v1.0.0
 	github.com/mdlayher/socket v0.7.0
+	github.com/metacubex/bart v0.29.0
+	github.com/metacubex/gvisor v0.0.0-20260922041103-e2cbcd6e7400
+	github.com/metacubex/http v0.1.8
+	github.com/metacubex/jsonv2 v0.0.0-20260721082349-16b4998c8f89
+	github.com/metacubex/tailscale-wireguard-go v0.0.0-20260725073821-e61ab99cede2
+	github.com/metacubex/tls v0.1.9
 	github.com/miekg/dns v1.1.73
 	github.com/mitchellh/go-ps v1.0.0
 	github.com/peterbourgon/ff/v3 v3.4.0
@@ -127,7 +129,6 @@ require (
 	github.com/tailscale/ts-gokrazy v0.0.0-20260630224145-b83088f2e52e
 	github.com/tailscale/web-client-prebuilt v0.0.0-20260917222731-e0ed2d0d0fea
 	github.com/tailscale/wf v0.0.0-20240214030419-6fbb0a674ee6
-	github.com/metacubex/tailscale-wireguard-go v0.0.0-20260725073821-e61ab99cede2
 	github.com/tailscale/xnet v0.0.0-20240729143630-8497ac4dab2e
 	github.com/tc-hib/winres v0.3.1
 	github.com/tcnksm/go-httpstat v0.2.0
@@ -154,7 +155,6 @@ require (
 	golang.zx2c4.com/wireguard v0.0.0-20260522210424-ecfc5a8d5446
 	golang.zx2c4.com/wireguard/windows v1.0.1
 	gopkg.in/yaml.v3 v3.0.1
-	github.com/metacubex/gvisor v0.0.0-20260922041103-e2cbcd6e7400
 	helm.sh/helm/v3 v3.21.4
 	honnef.co/go/tools v0.8.1
 	k8s.io/api v0.37.0
@@ -349,6 +349,7 @@ require (
 	github.com/google/go-github/v82 v82.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/google/goterm v0.0.0-20200907032337-555d40f16ae2 // indirect
+	github.com/google/pprof v0.0.0-20260802141513-ef3492d7dac3 // indirect
 	github.com/google/renameio/v2 v2.0.2 // indirect
 	github.com/google/rpmpack v0.7.1 // indirect
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 // indirect
@@ -418,6 +419,10 @@ require (
 	github.com/mattn/go-runewidth v0.0.24 // indirect
 	github.com/mdlayher/packet v1.1.2 // indirect
 	github.com/mdlayher/watchdog v0.0.0-20221003142519-49be0df7b3b5 // indirect
+	github.com/metacubex/cpu v0.1.0 // indirect
+	github.com/metacubex/hkdf v0.1.0 // indirect
+	github.com/metacubex/hpke v0.1.0 // indirect
+	github.com/metacubex/mlkem v0.1.0 // indirect
 	github.com/mgechev/revive v1.17.0 // indirect
 	github.com/mitchellh/copystructure v1.2.0 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
@@ -560,3 +565,5 @@ tool (
 	github.com/golangci/golangci-lint/v2/cmd/golangci-lint
 	github.com/stacklok/frizbee
 )
+
+replace github.com/metacubex/tailscale-wireguard-go => github.com/terrispg/tailscale-wireguard-go v0.0.0-20261228022546-cef50cd9d6c2
