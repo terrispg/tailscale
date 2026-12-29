@@ -819,10 +819,39 @@ func (s *Server) close() {
 }
 
 func (s *Server) doInit() {
-	s.shutdownCtx, s.shutdownCancel = context.WithCancel(context.Background())
+	ctx, cancel := context.WithCancel(context.Background())
+	s.mu.Lock()
+	s.shutdownCtx, s.shutdownCancel = ctx, cancel
+	s.mu.Unlock()
 	if err := s.start(); err != nil {
 		s.initErr = fmt.Errorf("tsnet: %w", err)
 	}
+}
+
+// Rebind closes and re-binds magicsock's UDP sockets, resets DERP connections
+// when the outbound interface changed, and triggers a fresh STUN/netcheck.
+// Call this when the host's outbound interface or TUN routing state changes
+// under SystemPacketListener.
+func (s *Server) Rebind(reason string) {
+	if s == nil {
+		return
+	}
+	s.mu.Lock()
+	lb := s.lb
+	shutdownCtx := s.shutdownCtx
+	s.mu.Unlock()
+	if lb == nil || (shutdownCtx != nil && shutdownCtx.Err() != nil) {
+		return
+	}
+	mc := lb.MagicConn()
+	if mc == nil {
+		return
+	}
+	mc.Rebind()
+	if reason == "" {
+		reason = "rebind"
+	}
+	mc.ReSTUN(reason)
 }
 
 // CertDomains returns the list of domains for which the server can
@@ -1102,7 +1131,9 @@ func (s *Server) start() (reterr error) {
 		lb.SetLogFlusher(s.logtail.StartFlush)
 	}
 	s.logf("tsnet starting with hostname %q, varRoot %q", s.hostname, s.rootPath)
+	s.mu.Lock()
 	s.lb = lb
+	s.mu.Unlock()
 	if err := ns.Start(lb); err != nil {
 		return fmt.Errorf("failed to start netstack: %w", err)
 	}

@@ -3940,6 +3940,7 @@ func (c *Conn) listenGroup(network string, port uint16) (_ []nettype.PacketConn,
 			return nil, 0, err
 		}
 		pconn := nettype.MakePacketConn(pc)
+		trySetUDPSocketOptions(pconn, c.logf)
 		addrStr := pconn.LocalAddr().String()
 		ap, err := netip.ParseAddrPort(addrStr)
 		if err == nil {
