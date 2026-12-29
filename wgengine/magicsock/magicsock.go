@@ -4110,6 +4110,14 @@ func (c *Conn) Rebind() {
 	c.resetEndpointStates()
 }
 
+// MakeNextNetcheckFull forces the next netcheck report (such as one triggered
+// by ReSTUN) to probe all DERP regions instead of running an incremental check.
+func (c *Conn) MakeNextNetcheckFull() {
+	if c != nil && c.netChecker != nil {
+		c.netChecker.MakeNextReportFull()
+	}
+}
+
 // resetEndpointStates resets the preferred address for all peers.
 // This is called when connectivity changes enough that we no longer
 // trust the old routes.

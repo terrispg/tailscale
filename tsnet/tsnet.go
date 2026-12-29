@@ -848,6 +848,7 @@ func (s *Server) Rebind(reason string) {
 		return
 	}
 	mc.Rebind()
+	mc.MakeNextNetcheckFull()
 	if reason == "" {
 		reason = "rebind"
 	}
