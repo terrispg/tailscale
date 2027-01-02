@@ -400,6 +400,8 @@ type LocalBackend struct {
 	loginFlags        controlclient.LoginFlags
 	notifyWatchers    map[string]*watchSession // by session ID
 	lastStatusTime    time.Time                // status.AsOf value of the last processed status update
+	netmapGen         uint64                   // incremented on every non-cached setNetMapLocked
+	netmapNotifyCh    chan struct{}            // closed & replaced when netmapGen advances or on shutdown
 	componentLogUntil map[string]componentLogState
 	currentUser       ipnauth.Actor
 	peerWGStateQueue  execqueue.ExecQueue // serializes WireGuard state transitions from wireguard-go
@@ -1393,6 +1395,10 @@ func (b *LocalBackend) shutdown() {
 
 	b.mu.Lock()
 	b.shutdownCalled = true
+	if b.netmapNotifyCh != nil {
+		close(b.netmapNotifyCh)
+		b.netmapNotifyCh = nil
+	}
 
 	b.stopReconnectTimerLocked()
 
@@ -7912,6 +7918,13 @@ func (b *LocalBackend) setNetMapLocked(nm *netmap.NetworkMap) {
 		b.logf("active login: %v", login)
 		b.activeLogin = login
 	}
+	if nm != nil && !nm.Cached {
+		b.netmapGen++
+		if b.netmapNotifyCh != nil {
+			close(b.netmapNotifyCh)
+			b.netmapNotifyCh = nil
+		}
+	}
 	b.pauseOrResumeControlClientLocked()
 
 	if nm != nil {
@@ -8530,6 +8543,61 @@ func peerCanProxyDNS(p tailcfg.NodeView) bool {
 func (b *LocalBackend) DebugRebind() error {
 	b.MagicConn().Rebind()
 	return nil
+}
+
+func (b *LocalBackend) netmapNotifyChLocked() chan struct{} {
+	syncs.RequiresMutex(&b.mu)
+	if b.netmapNotifyCh == nil {
+		b.netmapNotifyCh = make(chan struct{})
+	}
+	return b.netmapNotifyCh
+}
+
+// RefreshNetmap forces the active control client to restart its streaming map
+// poll and waits until a fresh non-cached NetworkMap is installed (or ctx is
+// canceled). WireGuard tunnels and persisted prefs are left untouched.
+func (b *LocalBackend) RefreshNetmap(ctx context.Context) error {
+	b.mu.Lock()
+	if b.shutdownCalled || b.state != ipn.Running {
+		b.mu.Unlock()
+		return nil
+	}
+	var refresher interface{ RefreshNetmap() bool }
+	if r, ok := b.cc.(interface{ RefreshNetmap() bool }); ok {
+		refresher = r
+	} else if b.ccAuto != nil {
+		refresher = b.ccAuto
+	}
+	if refresher == nil {
+		b.mu.Unlock()
+		return nil
+	}
+	startGen := b.netmapGen
+	waitCh := b.netmapNotifyChLocked()
+	b.mu.Unlock()
+
+	if !refresher.RefreshNetmap() {
+		return nil
+	}
+
+	for {
+		select {
+		case <-waitCh:
+			b.mu.Lock()
+			done := b.netmapGen > startGen || b.shutdownCalled
+			if !done {
+				waitCh = b.netmapNotifyChLocked()
+			}
+			b.mu.Unlock()
+			if done {
+				return nil
+			}
+		case <-ctx.Done():
+			return ctx.Err()
+		case <-b.ctx.Done():
+			return b.ctx.Err()
+		}
+	}
 }
 
 func (b *LocalBackend) DebugReSTUN() error {

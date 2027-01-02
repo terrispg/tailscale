@@ -775,6 +775,18 @@ func TestPeerChangeDiff(t *testing.T) {
 			want: &tailcfg.PeerChange{NodeID: 1, LastSeen: new(time.Unix(2, 0))},
 		},
 		{
+			name: "patch-lastseen-from-nil",
+			a:    &tailcfg.Node{ID: 1, Online: new(true)},
+			b:    &tailcfg.Node{ID: 1, Online: new(false), LastSeen: new(time.Unix(2, 0))},
+			want: &tailcfg.PeerChange{NodeID: 1, Online: new(false), LastSeen: new(time.Unix(2, 0))},
+		},
+		{
+			name: "miss-lastseen-to-nil",
+			a:    &tailcfg.Node{ID: 1, Online: new(false), LastSeen: new(time.Unix(1, 0))},
+			b:    &tailcfg.Node{ID: 1, Online: new(true)},
+			want: nil,
+		},
+		{
 			name: "patch-online-to-true",
 			a:    &tailcfg.Node{ID: 1, Online: new(false)},
 			b:    &tailcfg.Node{ID: 1, Online: new(true)},
@@ -785,6 +797,18 @@ func TestPeerChangeDiff(t *testing.T) {
 			a:    &tailcfg.Node{ID: 1, Online: new(true)},
 			b:    &tailcfg.Node{ID: 1, Online: new(false)},
 			want: &tailcfg.PeerChange{NodeID: 1, Online: new(false)},
+		},
+		{
+			name: "patch-online-from-nil",
+			a:    &tailcfg.Node{ID: 1},
+			b:    &tailcfg.Node{ID: 1, Online: new(true)},
+			want: &tailcfg.PeerChange{NodeID: 1, Online: new(true)},
+		},
+		{
+			name: "miss-online-to-nil",
+			a:    &tailcfg.Node{ID: 1, Online: new(true)},
+			b:    &tailcfg.Node{ID: 1},
+			want: nil,
 		},
 		{
 			name: "mix-patchable-and-not",

@@ -855,6 +855,24 @@ func (s *Server) Rebind(reason string) {
 	mc.ReSTUN(reason)
 }
 
+// RefreshNetmap forces the embedded node's control client to start a fresh
+// streaming map poll and waits until the new full NetworkMap is applied (or
+// ctx is canceled), without interrupting WireGuard tunnels or mutating stored
+// preferences.
+func (s *Server) RefreshNetmap(ctx context.Context) error {
+	if s == nil {
+		return nil
+	}
+	s.mu.Lock()
+	lb := s.lb
+	shutdownCtx := s.shutdownCtx
+	s.mu.Unlock()
+	if lb == nil || (shutdownCtx != nil && shutdownCtx.Err() != nil) {
+		return nil
+	}
+	return lb.RefreshNetmap(ctx)
+}
+
 // CertDomains returns the list of domains for which the server can
 // provide TLS certificates. These are also the DNS names for the
 // Server.

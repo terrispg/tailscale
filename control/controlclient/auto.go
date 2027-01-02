@@ -312,6 +312,23 @@ func (c *Auto) restartMap() {
 	c.updateControl()
 }
 
+// RefreshNetmap cancels the active streaming map poll (when logged in and not
+// paused) so mapRoutine immediately opens a fresh PollNetMap and fetches a full
+// up-to-date NetworkMap without disrupting data-plane tunnels or persisted prefs.
+func (c *Auto) RefreshNetmap() bool {
+	c.mu.Lock()
+	if c.closed || c.paused || !c.loggedIn {
+		c.mu.Unlock()
+		return false
+	}
+	c.cancelMapCtxLocked()
+	synced := c.inMapPoll
+	c.mu.Unlock()
+
+	c.logf("[v1] RefreshNetmap: synced=%v", synced)
+	return true
+}
+
 func (c *Auto) authRoutine() {
 	defer close(c.authDone)
 	bo := backoff.NewBackoff("authRoutine", c.logf, 30*time.Second)

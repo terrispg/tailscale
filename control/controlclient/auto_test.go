@@ -171,3 +171,39 @@ func TestWaitRetryAfter(t *testing.T) {
 		})
 	}
 }
+
+func TestAutoRefreshNetmap(t *testing.T) {
+	ctx, cancel := context.WithCancel(context.Background())
+	c := &Auto{
+		logf:      t.Logf,
+		loggedIn:  true,
+		mapCtx:    ctx,
+		mapCancel: cancel,
+	}
+	defer func() {
+		c.mu.Lock()
+		c.closed = true
+		c.cancelMapCtxLocked()
+		c.mu.Unlock()
+	}()
+
+	if !c.RefreshNetmap() {
+		t.Fatal("RefreshNetmap = false, want true when logged in and unpaused")
+	}
+	if ctx.Err() == nil {
+		t.Fatal("expected previous mapCtx to be canceled")
+	}
+	c.mu.Lock()
+	nextCtx := c.mapCtx
+	c.mu.Unlock()
+	if nextCtx == ctx || nextCtx.Err() != nil {
+		t.Fatal("expected a fresh non-canceled mapCtx after RefreshNetmap")
+	}
+
+	c.mu.Lock()
+	c.paused = true
+	c.mu.Unlock()
+	if c.RefreshNetmap() {
+		t.Fatal("RefreshNetmap = true while paused, want false")
+	}
+}

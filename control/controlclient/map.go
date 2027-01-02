@@ -899,13 +899,31 @@ func peerChangeDiff(was tailcfg.NodeView, n *tailcfg.Node, onFalse func(string))
 				return nil, false
 			}
 		case "Online":
-			if wasOnline, ok := was.Online().GetOk(); ok && n.Online != nil && *n.Online != wasOnline {
-				pc().Online = new(*n.Online)
+			wasOnline, wasOk := was.Online().GetOk()
+			if !wasOk && n.Online == nil {
+				continue
 			}
+			if wasOk && n.Online != nil && *n.Online == wasOnline {
+				continue
+			}
+			if n.Online == nil {
+				onFalse(field)
+				return nil, false
+			}
+			pc().Online = new(*n.Online)
 		case "LastSeen":
-			if wasSeen, ok := was.LastSeen().GetOk(); ok && n.LastSeen != nil && !wasSeen.Equal(*n.LastSeen) {
-				pc().LastSeen = new(*n.LastSeen)
+			wasSeen, wasOk := was.LastSeen().GetOk()
+			if !wasOk && n.LastSeen == nil {
+				continue
 			}
+			if wasOk && n.LastSeen != nil && wasSeen.Equal(*n.LastSeen) {
+				continue
+			}
+			if n.LastSeen == nil {
+				onFalse(field)
+				return nil, false
+			}
+			pc().LastSeen = new(*n.LastSeen)
 		case "MachineAuthorized":
 			if was.MachineAuthorized() != n.MachineAuthorized {
 				onFalse(field)
